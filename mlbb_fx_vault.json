@@ -1,1 +1,4041 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "name": "Classic",
+      "type": "recall",
+      "description": "Default"
+    },
+    {
+      "name": "Worldie",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Emerald Road",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "S.A.B.E.R. Skin Exclusive",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "StarLight",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Light & Dark",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Halloween",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Christmas",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Spring Festival",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "MSC Tournament",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "V.E.N.O.M. Skin Exclusive",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "MCL Tournament",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "Summer Gala",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Sky Guardian",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "The King Of Fighters",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "Carp Windsocks Fluttering",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Fire Crown",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "The Oriental Fighters",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "2019 M1 Glory",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "Seal of Anvil Crawlers",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "Star Cluster",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Lightborn’s Soul",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "Snowman",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "Seal of Eternal Flower",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Super Return",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Party King",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "M1 Champion Recall Effect",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "Dragon Mark",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "The Return of The Sword",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "Champion’s Return",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "Blazing West Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Blazing Bounties",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "M2 Glory Recall Effect",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "Thunder Returns",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Dashing Cat",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Return of the Storm",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "MLBB X Star Wars Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Return of the Future",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Party Star",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "M2 Champion Recall Effect",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "Lucky Golden Egg",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "We are here, we are waiting.",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "The 5th Anniversary Is Here!",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Darkest Return",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "M3 Glorious Return",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "M3 Savage Return",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "Homebound Lily",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Enticing Return",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Return of Hope",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Recall: Wonder Park",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "515! Shuttle!",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Foreboding Return",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Dragon Warrior Returns!",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "M3 Champion Recall Effect",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "Black Void",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "The Return of The Exorcists",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "MLBB X Saint Seiya Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Return: Wings of Judgment",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Fortification Return",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "M4 Glory Recall Effect",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "Stellar Brilliance Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "StarLight Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Shadow Knight Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Dimensional Dragon Recall Effect",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "Jujutsu Kaisen Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Atomic Pop Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "The Exorcists Squad Recall Effect",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "Test Server: Recall",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Sky Guardian 2023 Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Ducati Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Beyond the Clouds Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Neobeasts Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "M4 Champion Recall Effect",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "Mistbenders Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Cyber Dragon Recall Effect",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "M5 Glory Recall Effect",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "Avatar of Time Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Ethereal Butterfly Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Shadow Wisdom Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Attack on Titan Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "SPARKLE Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Rhythmic Echo Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Orochi",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Soul Vessels Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "MRO Recall Effect: Champion's Here",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "MRO Recall Effect: Champion's Return",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "Kishin Densetsu Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "APBren Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "DEWA Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "EVOS Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "OMG Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "ONIC Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "RSG Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "TLID Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "TLPH Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "TNC Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "RORA Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "RBL Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "APBR Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "GEEK Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "HUNTER×HUNTER Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Cosmic Blaze Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Concerto of Light Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Recall Effect #301173 (heng_load_SBGJ)",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "M6 Glory Recall Effect",
+      "type": "recall",
+      "description": "Tournament"
+    },
+    {
+      "name": "OPPO Smooth Legend Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "GOLDEN MONTH Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "MLBB × NARUTO Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Converging Blades Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Neobeasts Phase II Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Aspirants Conquest Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Metro Zero Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "ONIC PH Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Queller of Chaos Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Abyssal Thunder",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "MLBB × SpongeBob SquarePants Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Soul Vessels Phase II Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Eternal Seasons: Spring & Fall Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Crab Bless Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "TWIS Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "FLCN Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "NAVI Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Thunder Ascendant Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "M7 Glory Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Golden Month 2026 Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "OPPO Hyper Legend Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "The Exorcists: Sealed Sanctum Recall Effect",
+      "type": "recall",
+      "description": "Epic / Collab"
+    },
+    {
+      "name": "Recall Effect #302008 (manceIcon01_CN)",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Recall Effect #302075 (cheng_load_CXK)",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Battle Hub Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Recall Effect #301292 (uicheng_301284)",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "10th Anniversary Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Steampunk Residence Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Beyond Legacy! Asian Glory Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Aspirants Unite Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Aurora Gaming PH Recall Effect",
+      "type": "recall",
+      "description": "Exclusive"
+    },
+    {
+      "name": "Credit Badge",
+      "type": "emote",
+      "description": "Default"
+    },
+    {
+      "name": "Shiny Harper",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Escape?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Punch down!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Shhh...",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Let's go!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Long-Legged",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Recruitment Elite",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Smile Killer",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Fire Master",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Art of Ice",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Good boy~",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Biubiubiu~",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Follow me!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Onic.Udil",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Onic.Sasa",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Onic.Psychoo",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Onic.Antimage",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Take the Hook",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Penalize",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Abyss Twin",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Weapon Care",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "M1 Glory",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Badge of Glory",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Fist of Glory",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Bambang Pamungkas",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Kim Kurniawan",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Febri Hariyadi",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Dawnbreak",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Take this!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Craftsman’s Spirit",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Merry Christmas!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Merry Christmas!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Merry Christmas!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Angry!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Guitar Hero",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Pumping Iron",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Happy Spring Festival!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Happy Spring Festival!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Manly Romance",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Surprise!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Come and Get Me",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Here I come!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Let me show you something!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Bye bye!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "M1 Champion Battle Emote",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Double Kawaii!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Search for Enemy",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Huuuuug ~",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Glorious MSC",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Heartthrob",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Pretty Please",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Time-out",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "We're Done.",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Whisper",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "zzz",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Marionette",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Sweet Summer",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Cool Summer",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hot Summer",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "RRQ.Lemon",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Piece of cake!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Ha! Got one!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Yo!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Genflix Aerowolf",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Alter Ego",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "AURAFIRE",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Bigetron Alpha",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40270",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40271",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40272",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40273",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40274",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40275",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40276",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40277",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40278",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40279",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40280",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40281",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40282",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40283",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40284",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40285",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40286",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40287",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40288",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40289",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40290",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40291",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40292",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40293",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40294",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40295",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40296",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40297",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40298",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40299",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Love ya!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Love ya too!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Ready... Fire!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Storm Is Coming",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Yo! Rap Star",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hiya!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Surprised Shot",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Gut Punch",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Past Nightmare",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Invincible Champion",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "515 For Just YOU and ME",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "My arrows never miss",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Be happy!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Our Song",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Welcome to my realm!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Sweet Bear",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Meow?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MSC Legends Return",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "May the force be with you.",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "You don't know the power of the darkside.",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Stare",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Sassy Selena",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "The Mod Protects You!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Let's Go on a Date!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hehe",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Righteous Retribution!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "RRQ.Lemon 2",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Reverse All!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Happy Independence Day!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Doge",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Onlooker",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "M2 Champion Battle Emote",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "(:D)",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Autobots, roll out!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Do as I command!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Bumblebee reporting for duty!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Long Live Malaysia!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Love You Too!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Happy 5th Anniversary!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "U Want Candy?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "BLACK-PH@2021",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Bren-PH@2021",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Echo-PH@2021",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "NXPE-PH@2021",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Onic-PH@2021",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "RSG-PH@2021",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "OMG-PH@2021",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "TNC-PH@2021",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "AE-ID@2021",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "AURA-ID@2021",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "BTR-ID@2021",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "EVOS-ID@2021",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "GEEK-ID@2021",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "ONIC-ID@2021",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "RBG-ID@2021",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "RRQ-ID@2021",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Villain's Sorrow",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Destructive Force",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Try me",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "NEXT!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "No ~ No ~~",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Try harder!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Catch me!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Ho~ Ho~",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Definitely Not Napping!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "M3 Glory",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "M3 Savage Howl",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Reserved String",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Never Miss",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "BDL@M3",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "MLBB Battle Emote #40370",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40371",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40372",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40373",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40374",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40375",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40376",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40377",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40378",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40379",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40380",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40381",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40382",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40383",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40384",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40385",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40386",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40387",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40388",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40389",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40390",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40391",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40392",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40393",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40394",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40395",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40396",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40397",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40398",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40399",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Happy Ramadan",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Startled",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Bioroid Here",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "515: Zilong",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "515: Ling",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "515: Wanwan",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "515: Yin",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Ic3_fr0Gz",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Soloz",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "WOODSKIY DED",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "H E R L E K I N G",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Al-Kyuubi",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Jess No Limit",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "ChooxTv",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Sky Wee",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Gosu General",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Paranoid",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "yBig",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Golden Fist",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Glorious MSC 2022",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Final Verdict",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "My Time will Come!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Me Grimlock King!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Ravage Eject!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Imminent Peril",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Nana's Wink",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "First Order Jet Trooper",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Captain Chrono",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Best of the Day",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Interstellar Power",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "I'm the Dragon Warrior",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "The Throne Is Mine",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Kai Has Returned",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "M3 Champion Battle Emote",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "RRQ-ID@2022",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "RBL-ID@2022",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "BTR-ID@2022",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "EVOS-ID@2022",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "GEEK-ID@2022",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "AE-ID@2022",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "ONIC-ID@2022",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "AURA-ID@2022",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "NXPE-PH@2022",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "ECHO-PH@2022",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "OMG-PH@2022",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "TNC-PH@2022",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "ONIC-PH@2022",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Close Friend",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Guardian Eye",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Gunslinger Girl",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Pegasus Meteor Fist",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Phoenix Illusion Demon Fist",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Rozan Shō Ryū Ha",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Wizard Magic",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Chills",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Embarrassed",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Let's Go, Tetra!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Good Job!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Extra Magic",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Lightning Glow",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Signature Move",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "M4 Burmese Python",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "M4 Light Chaser's Will",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "M4 Glory",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Jess & Sisca",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Malaysia Boleh",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Togetherness",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Cyber Blade",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Knight's Honor",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Delighted",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40470",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40471",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40472",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40473",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40474",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40475",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40476",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40477",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40478",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40479",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40480",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40481",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40482",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40483",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40484",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40485",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40486",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40487",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40488",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40489",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40490",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40491",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40492",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40493",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40494",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40495",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40496",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40497",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40498",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40499",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "La-la-la",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Clenched Fist",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Like I Care",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Support Cheer",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40504",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "New Year Fest 2024",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "On the other side of the sea",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Tch.",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Thank you for wrapping this scarf around me",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Freedom!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Strike!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hit!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Soaring Auspice",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "DEWA-ID@2024",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Try It",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "No Worries",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Apologize",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Easy Peasy",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Furious",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "I'm the Queen",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Ahaha",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Burn it up!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Power Geyser!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Bring it on!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Rank Up!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Goal!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MCL Champion! (Effective During Tournaments)",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Just in Time",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Watch this!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Sweet Smile",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Well done!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Piece of cake!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "This is bad",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "It'll work",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Pleasant Surprise",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Signature Move",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MRO - That's Me, Alright",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MRO - Be No.1",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Driven Determination",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "My Turn",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Flawless",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Looking Forward",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Pantang Mundur",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "It's your turn.",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Diavel V4 Rider",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "M5 Champion: Cheers",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Tea Time",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Roger That!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Power!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "M6 Champion",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "M6 Greetings",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Yun na 'yon?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Happy 8th Anniversary!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Shifting Magician",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Growl",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Light for you",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "My bad!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Trickster",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Happy Diwali!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hi!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Laid Back",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Just Smile",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Definitely!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "No-No",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Surprise!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Sleep Tight",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Troubled",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Heh Heh - Ollie",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Wish You An Abundant Year!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Dance Together",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40570",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40571",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40572",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40573",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40574",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40575",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40576",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40577",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40578",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40579",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40580",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40581",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40582",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40583",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40584",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40585",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40586",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40587",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40588",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40589",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40590",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40591",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40592",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40593",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40594",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40595",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40596",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40597",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40598",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40599",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Happy Easter",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Are you okay?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "One Strike!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "2024 MY HERO WINNER",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "TLID-ID@2025",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "NAVI-ID@2025",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "RORA-PH@2025",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "TLPH-PH@2025",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "TWIS-PH@2025",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "APBR-PH@2025",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "FLCN-PH@2025",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Have a Snack",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "No Way",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Love It",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Bitter Smile",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Oh Really?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Will Do!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Are You Kidding?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Off We Go!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Love Cuddle!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Fuming Mad",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Zetian's Recognition",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Seriously?!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "So Scared!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "So Annoying!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hey Everyone!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Fair Enough?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "CarryMinati - You're Legendary!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "CarryMinati - Awesome",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Dyrroth - You're Too Weak",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Dyrroth - Hahaha",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Dyrroth - Crying",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Dyrroth - Angry",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Just a Bit More",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Come on, Efe Warriors!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Nothing Happened",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Happy Independence Day!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "BSK-7",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "BSK-45",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "BSK-73",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "BSK-84",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Glory to Malaysia!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Yay!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Pretty Good, Huh?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Uh-oh",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Awesome",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "For Real?!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hahaha!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Seriously?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "M6 Champion Battle Emote",
+      "type": "emote",
+      "description": "Esports / MPL"
+    },
+    {
+      "name": "Festival of Lights and Water 2025",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Happy Diwali!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Even the Abyss Bugs Are Better…",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Coming Soon",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hi!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Heart Broken",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Love Them All",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "National Heroes Day",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "HEH HEH",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Oura Mantap Lekku!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Set1awanade HAHAHA!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Yes, Sir!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Looking Good, Right?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "S8UL MortaL - Stop me if you can",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hurry Up",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Reserved String",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Reserved String",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Reserved String",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Rik Rey Bon Om Touk 2025",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Aurora - Frozen",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40670",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40671",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40672",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40673",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40674",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40675",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40676",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40677",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40678",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40679",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40680",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40681",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40682",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40683",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40684",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40685",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40686",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40687",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40688",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40689",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40690",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40691",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40692",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40693",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40694",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40695",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40696",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40697",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40698",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40699",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "M7 Rise Gatot",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MabarSatsetNoDrama",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Byeee!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "GetGetAw!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Wow, Bida!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Kena Pancing Ke?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MAMAMAMA",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Taste of Victory",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Reserved String",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Reserved String",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Spotless",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Shhh...",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Sahur, sahur!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Ok ke tu?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Ouch!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Oh, My Midas Touch",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Come Get Some!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Mastermind",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "What's Going On?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hmph! You Scared?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Oops",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Bleh!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "LMAO!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Caught 'Em All",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Shoo",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "What?!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Gotcha!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Be Patient, Babe",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "See Through",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Granger: Love's Salute",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Mira: Sayang, it's OK",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Here I am",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Crying",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Laughing",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Red Card!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Tai-coon",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Well Fought",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Still Standing",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Victory is Mine",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Got 'Em!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Reserved String",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Reserved String",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Jeetega India",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hello Po!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Happy Rhino Day",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "You're So Strong!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hirara Got You!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Reserved String",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Nice One",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Bring it!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hehe, See Ya",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Let's Settle This",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "10 Years Together",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Aim for the Stars",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Windah Gak Sabar",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Shadow Arts, Perfected",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Leave it to me!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hmph!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "So What?",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Enough Said",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Boiling Mad",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Nooo!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "10th Anniversary Cake Battle Emote",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "It's Bang time!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Good Job",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Money's Mine, Gotta Go!",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "6 7",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "Hmm...",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40768",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40769",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40770",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40771",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40772",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40773",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40774",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40775",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40776",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40777",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40778",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40779",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40780",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40781",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40782",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40783",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40784",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40785",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40786",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40787",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40788",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40789",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40790",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40791",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40792",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40793",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40794",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40795",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40796",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40797",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #40801",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #41800",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #41801",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #41802",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #41803",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #41804",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #41805",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #42001",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #5000505",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #5000506",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #5000507",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511002",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511003",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511004",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511005",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511006",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511007",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511008",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511009",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511010",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511011",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511012",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511013",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511014",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511015",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511016",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511017",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511018",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511019",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511020",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511021",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511022",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511023",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511024",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511025",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511026",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511027",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511028",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511029",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511030",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511031",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511032",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511033",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511034",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511035",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511036",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511037",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511038",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511039",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511040",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511041",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511042",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511043",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511044",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511045",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #511046",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #520092",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #520093",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #520094",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #520095",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #520096",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #520097",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #520098",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #520099",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #520100",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #5100765",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #5000353",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #5000354",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #5000355",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #5000356",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #5000559",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #5000610",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #5000648",
+      "type": "emote",
+      "description": "Battle Emote"
+    },
+    {
+      "name": "MLBB Battle Emote #5000708",
+      "type": "emote",
+      "description": "Battle Emote"
+    }
+  ]
+}
 
