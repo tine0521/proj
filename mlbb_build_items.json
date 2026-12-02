@@ -1,1 +1,536 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "hero_id": "all",
+      "name": "Bloodlust Axe",
+      "description": "Attack • 1970 • Removed"
+    },
+    {
+      "hero_id": "all",
+      "name": "Blade of Despair",
+      "description": "Attack • 3010 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Berserker's Fury",
+      "description": "Attack • 2390 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Endless Battle",
+      "description": "Attack • 2330 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Demon Hunter Sword",
+      "description": "Attack • 2180 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Great Dragon Spear",
+      "description": "Attack • 2140 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Malefic Gun",
+      "description": "Attack • 2120 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "War Axe",
+      "description": "Attack • 2100 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Malefic Roar",
+      "description": "Attack • 2060 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Corrosion Scythe",
+      "description": "Attack • 2050 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Sea Halberd",
+      "description": "Attack • 2050 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Rose Gold Meteor",
+      "description": "Attack • 2030 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Haas' Claws",
+      "description": "Attack • 2020 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Hunter Strike",
+      "description": "Attack • 2010 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Golden Staff",
+      "description": "Attack • 2000 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Blade of the Heptaseas",
+      "description": "Attack • 1950 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Wind of Nature",
+      "description": "Attack • 1910 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Windtalker",
+      "description": "Attack • 1880 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Power Potion",
+      "description": "Attack • 1500 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Magic Blade",
+      "description": "Attack • 1050 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Swift Crossbow",
+      "description": "Attack • 1000 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Legion Sword",
+      "description": "Attack • 910 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Rogue Meteor",
+      "description": "Attack • 900 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Fury Hammer",
+      "description": "Attack • 830 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Ogre Tomahawk",
+      "description": "Attack • 650 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Regular Spear",
+      "description": "Attack • 600 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Iron Hunting Bow",
+      "description": "Attack • 450 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Vampire Mallet",
+      "description": "Attack • 400 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Javelin",
+      "description": "Attack • 320 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Knife",
+      "description": "Attack • 280 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Dagger",
+      "description": "Attack • 250 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Holy Crystal",
+      "description": "Magic • 3000 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Lightning Truncheon",
+      "description": "Magic • 2250 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Wishing Lantern",
+      "description": "Magic • 2250 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Glowing Wand",
+      "description": "Magic • 2150 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Starlium Scythe",
+      "description": "Magic • 2120 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Blood Wings",
+      "description": "Magic • 2100 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Enchanted Talisman",
+      "description": "Magic • 2070 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Ice Queen Wand",
+      "description": "Magic • 2040 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Clock of Destiny",
+      "description": "Magic • 2030 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Feather of Heaven",
+      "description": "Magic • 2030 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Concentrated Energy",
+      "description": "Magic • 2020 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Genius Wand",
+      "description": "Magic • 2000 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Divine Glaive",
+      "description": "Magic • 1970 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Flask of the Oasis",
+      "description": "Magic • 1850 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Magic Potion",
+      "description": "Magic • 1500 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Tome of Evil",
+      "description": "Magic • 950 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Magic Wand",
+      "description": "Magic • 820 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Elegant Gem",
+      "description": "Magic • 700 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Azure Blade",
+      "description": "Magic • 600 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Exotic Veil",
+      "description": "Magic • 600 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Mystic Container",
+      "description": "Magic • 500 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Book of Sages",
+      "description": "Magic • 450 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Mystery Codex",
+      "description": "Magic • 300 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Power Crystal",
+      "description": "Magic • 220 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Magic Necklace",
+      "description": "Magic • 120 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Guardian Helmet",
+      "description": "Defense • 2500 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Queen's Wings",
+      "description": "Defense • 2250 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Antique Cuirass",
+      "description": "Defense • 2170 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Athena's Shield",
+      "description": "Defense • 2150 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Immortality",
+      "description": "Defense • 2120 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Chastise Pauldron",
+      "description": "Defense • 2100 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Brute Force Breastplate",
+      "description": "Defense • 2070 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Dominance Ice",
+      "description": "Defense • 2010 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Blade Armor",
+      "description": "Defense • 1910 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Cursed Helmet",
+      "description": "Defense • 1910 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Radiant Armor",
+      "description": "Defense • 1880 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Oracle",
+      "description": "Defense • 1860 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Thunder Belt",
+      "description": "Defense • 1820 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Rock Potion",
+      "description": "Defense • 1500 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Silence Robe",
+      "description": "Defense • 1020 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Molten Essence",
+      "description": "Defense • 800 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Black Ice Shield",
+      "description": "Defense • 780 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Dreadnaught Armor",
+      "description": "Defense • 730 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Ares Belt",
+      "description": "Defense • 700 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Steel Legplates",
+      "description": "Defense • 630 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Hero's Ring",
+      "description": "Defense • 450 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Vitality Crystal",
+      "description": "Defense • 300 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Leather Jerkin",
+      "description": "Defense • 220 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Magic Resist Cloak",
+      "description": "Defense • 220 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Healing Necklace",
+      "description": "Defense • 140 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Arcane Boots",
+      "description": "Movement • 720 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Demon Shoes",
+      "description": "Movement • 720 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Magic Shoes",
+      "description": "Movement • 720 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Rapid Boots",
+      "description": "Movement • 720 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Swift Boots",
+      "description": "Movement • 720 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Tough Boots",
+      "description": "Movement • 720 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Warrior Boots",
+      "description": "Movement • 720 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Boots",
+      "description": "Movement • 250 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Bloody Retribution",
+      "description": "Jungle • 0 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Flame Retribution",
+      "description": "Jungle • 0 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Ice Retribution",
+      "description": "Jungle • 0 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Active - Conceal",
+      "description": "Roam • 0 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Passive - Dire Hit",
+      "description": "Roam • 0 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Passive - Encourage",
+      "description": "Roam • 0 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Passive - Favor",
+      "description": "Roam • 0 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Fleeting Time",
+      "description": "Hybrid • 2050 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Winter Crown",
+      "description": "Hybrid • 1910 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Sky Piercer",
+      "description": "Hybrid • 1500 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Expert Gloves",
+      "description": "Hybrid • 500 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Flower of Hope",
+      "description": "Hero-specific • 0 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Lantern of Hope",
+      "description": "Hero-specific • 0 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Allow Throw",
+      "description": "Hero-specific • 0 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Broken Heart",
+      "description": "Hero-specific • 0 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Resonating Heart",
+      "description": "Hero-specific • 0 • Available"
+    },
+    {
+      "hero_id": "all",
+      "name": "Throw Forbidden",
+      "description": "Hero-specific • 0 • Available"
+    }
+  ]
+}
 
