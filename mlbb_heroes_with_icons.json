@@ -4,673 +4,806 @@
     {
       "id": "miya",
       "name": "Miya",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Hero011-portrait.png"
     },
     {
       "id": "balmond",
       "name": "Balmond",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/c4/Hero021-portrait.png"
     },
     {
       "id": "saber",
       "name": "Saber",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://github.com/Mexi23/JCGameUtility/raw/refs/heads/main/Saber_Default_image.png"
     },
     {
       "id": "alice",
       "name": "Alice",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero041-portrait.png"
     },
     {
       "id": "nana",
       "name": "Nana",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero051-portrait.png"
     },
     {
       "id": "tigreal",
       "name": "Tigreal",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b8/Hero061-portrait.png"
     },
     {
       "id": "alucard",
       "name": "Alucard",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/01/Hero071-portrait.png"
     },
     {
       "id": "karina",
       "name": "Karina",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/41/Hero081-portrait.png/revision/latest?cb=20240605133151"
     },
     {
       "id": "akai",
       "name": "Akai",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/9d/Hero091-portrait.png"
     },
     {
       "id": "franco",
       "name": "Franco",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b3/Hero101-portrait.png"
     },
     {
       "id": "bane",
       "name": "Bane",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8d/Hero111-portrait.png"
     },
     {
       "id": "bruno",
       "name": "Bruno",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/44/Hero121-portrait.png"
     },
     {
       "id": "clint",
       "name": "Clint",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d9/Hero131-portrait.png"
     },
     {
       "id": "rafaela",
       "name": "Rafaela",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d0/Hero141-portrait.png"
     },
     {
       "id": "eudora",
       "name": "Eudora",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/ab/Hero151-portrait.png"
     },
     {
       "id": "zilong",
       "name": "Zilong",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/7a/Hero161-portrait.png"
     },
     {
       "id": "fanny",
       "name": "Fanny",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/7f/Hero171-portrait.png/revision/latest?cb=20240605151224"
     },
     {
       "id": "layla",
       "name": "Layla",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/58/Hero181-portrait.png"
     },
     {
       "id": "minotaur",
       "name": "Minotaur",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/9f/Hero191-portrait.png"
     },
     {
       "id": "lolita",
       "name": "Lolita",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/20/Hero201-portrait.png"
     },
     {
       "id": "hayabusa",
       "name": "Hayabusa",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/35/Hero211-portrait.png/revision/latest?cb=20220525170632"
     },
     {
       "id": "freya",
       "name": "Freya",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/54/Hero221-portrait.png"
     },
     {
       "id": "gord",
       "name": "Gord",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a7/Hero231-portrait.png"
     },
     {
       "id": "natalia",
       "name": "Natalia",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/68/Hero241-portrait.png/revision/latest?cb=20240121131843"
     },
     {
       "id": "kagura",
       "name": "Kagura",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8e/Hero251-portrait.png"
     },
     {
       "id": "chou",
       "name": "Chou",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Hero261-portrait.png"
     },
     {
       "id": "sun",
       "name": "Sun",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Hero271-portrait.png"
     },
     {
       "id": "alpha",
       "name": "Alpha",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b0/Hero281-portrait.png"
     },
     {
       "id": "ruby",
       "name": "Ruby",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b4/Hero291-portrait.png"
     },
     {
       "id": "yisunshin",
       "name": "Yi Sun-shin",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/29/Hero301-portrait.png/revision/latest?cb=20220525171302"
     },
     {
       "id": "moskov",
       "name": "Moskov",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/60/Hero311-portrait.png"
     },
     {
       "id": "johnson",
       "name": "Johnson",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4a/Hero321-portrait.png"
     },
     {
       "id": "cyclops",
       "name": "Cyclops",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Hero331-portrait.png"
     },
     {
       "id": "estes",
       "name": "Estes",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/c0/Hero341-portrait.png"
     },
     {
       "id": "hilda",
       "name": "Hilda",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/dc/Hero351-portrait.png"
     },
     {
       "id": "aurora",
       "name": "Aurora",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/30/Hero361-portrait.png"
     },
     {
       "id": "lapulapu",
       "name": "Lapu-Lapu",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/78/Hero371-portrait.png"
     },
     {
       "id": "vexana",
       "name": "Vexana",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Hero381-portrait.png"
     },
     {
       "id": "roger",
       "name": "Roger",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/33/Hero391-portrait.png"
     },
     {
       "id": "karrie",
       "name": "Karrie",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/db/Hero401-portrait.png"
     },
     {
       "id": "gatotkaca",
       "name": "Gatotkaca",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/ba/Hero411-portrait.png"
     },
     {
       "id": "harley",
       "name": "Harley",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/81/Hero421-portrait.png/revision/latest?cb=20231231170336"
     },
     {
       "id": "irithel",
       "name": "Irithel",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b8/Hero431-portrait.png"
     },
     {
       "id": "grock",
       "name": "Grock",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/95/Hero441-portrait.png"
     },
     {
       "id": "argus",
       "name": "Argus",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Hero451-portrait.png"
     },
     {
       "id": "odette",
       "name": "Odette",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Hero461-portrait.png"
     },
     {
       "id": "lancelot",
       "name": "Lancelot",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/df/Hero471-portrait.png/revision/latest?cb=20240501053243"
     },
     {
       "id": "diggie",
       "name": "Diggie",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Hero481-portrait.png"
     },
     {
       "id": "hylos",
       "name": "Hylos",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/1e/Hero491-portrait.png"
     },
     {
       "id": "zhask",
       "name": "Zhask",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/fe/Hero501-portrait.png"
     },
     {
       "id": "helcurt",
       "name": "Helcurt",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Hero511-portrait.png/revision/latest?cb=20240502101747"
     },
     {
       "id": "pharsa",
       "name": "Pharsa",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Hero521-portrait.png"
     },
     {
       "id": "lesley",
       "name": "Lesley",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f1/Hero531-portrait.png"
     },
     {
       "id": "jawhead",
       "name": "Jawhead",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/2c/Hero541-portrait.png"
     },
     {
       "id": "angela",
       "name": "Angela",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/6b/Hero551-portrait.png"
     },
     {
       "id": "gusion",
       "name": "Gusion",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Hero561-portrait.png/revision/latest?cb=20240611065025"
     },
     {
       "id": "valir",
       "name": "Valir",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/9e/Hero571-portrait.png"
     },
     {
       "id": "martis",
       "name": "Martis",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0b/Hero581-portrait.png"
     },
     {
       "id": "uranus",
       "name": "Uranus",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/bb/Hero591-portrait.png"
     },
     {
       "id": "hanabi",
       "name": "Hanabi",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/95/Hero601-portrait.png"
     },
     {
       "id": "change",
       "name": "Chang'e",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/63/Hero611-portrait.png"
     },
     {
       "id": "kaja",
       "name": "Kaja",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/86/Hero621-portrait.png"
     },
     {
       "id": "selena",
       "name": "Selena",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero631-portrait.png"
     },
     {
       "id": "aldous",
       "name": "Aldous",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/61/Hero641-portrait.png"
     },
     {
       "id": "claude",
       "name": "Claude",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/61/Hero651-portrait.png"
     },
     {
       "id": "vale",
       "name": "Vale",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Hero661-portrait.png"
     },
     {
       "id": "leomord",
       "name": "Leomord",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/de/Hero671-portrait.png"
     },
     {
       "id": "lunox",
       "name": "Lunox",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d8/Hero681-portrait.png"
     },
     {
       "id": "hanzo",
       "name": "Hanzo",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f8/Hero691-portrait.png"
     },
     {
       "id": "belerick",
       "name": "Belerick",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8d/Hero701-portrait.png"
     },
     {
       "id": "kimmy",
       "name": "Kimmy",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Hero711-portrait.png"
     },
     {
       "id": "thamuz",
       "name": "Thamuz",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/74/Hero721-portrait.png"
     },
     {
       "id": "harith",
       "name": "Harith",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Hero731-portrait.png"
     },
     {
       "id": "minsitthar",
       "name": "Minsitthar",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/83/Hero741-portrait.png"
     },
     {
       "id": "kadita",
       "name": "Kadita",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3e/Hero751-portrait_%282018-2026%29.png"
     },
     {
       "id": "faramis",
       "name": "Faramis",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d0/Hero761-portrait.png"
     },
     {
       "id": "badang",
       "name": "Badang",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/2c/Hero771-portrait_%282019-2026%29.png"
     },
     {
       "id": "khufra",
       "name": "Khufra",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0f/Hero781-portrait.png"
     },
     {
       "id": "granger",
       "name": "Granger",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Hero791-portrait.png"
     },
     {
       "id": "guinevere",
       "name": "Guinevere",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero801-portrait.png"
     },
     {
       "id": "esmeralda",
       "name": "Esmeralda",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/42/Hero811-portrait.png"
     },
     {
       "id": "terizla",
       "name": "Terizla",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/6d/Hero821-portrait.png"
     },
     {
       "id": "xborg",
       "name": "X.Borg",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/50/Hero831-portrait.png"
     },
     {
       "id": "ling",
       "name": "Ling",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e0/Hero841-portrait.png"
     },
     {
       "id": "dyrroth",
       "name": "Dyrroth",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/2c/Hero851-portrait.png"
     },
     {
       "id": "lylia",
       "name": "Lylia",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Hero861-portrait.png"
     },
     {
       "id": "baxia",
       "name": "Baxia",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d0/Hero871-portrait.png"
     },
     {
       "id": "masha",
       "name": "Masha",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/ae/Hero881-portrait.png"
     },
     {
       "id": "wanwan",
       "name": "Wanwan",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8f/Hero891-portrait.png"
     },
     {
       "id": "silvanna",
       "name": "Silvanna",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/Hero901-portrait.png"
     },
     {
       "id": "cecilion",
       "name": "Cecilion",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/7f/Hero911-portrait.png"
     },
     {
       "id": "carmilla",
       "name": "Carmilla",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/30/Hero921-portrait.png"
     },
     {
       "id": "atlas",
       "name": "Atlas",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/7c/Hero931-portrait.png"
     },
     {
       "id": "popolandkupa",
       "name": "Popol and Kupa",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a5/Hero941-portrait.png"
     },
     {
       "id": "yuzhong",
       "name": "Yu Zhong",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/10/Hero951-portrait.png"
     },
     {
       "id": "luoyi",
       "name": "Luo Yi",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/71/Hero961-portrait_%282020-2026%29.png"
     },
     {
       "id": "benedetta",
       "name": "Benedetta",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/1d/Hero971-portrait.png"
     },
     {
       "id": "khaleed",
       "name": "Khaleed",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/c6/Hero981-portrait.png"
     },
     {
       "id": "barats",
       "name": "Barats",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0f/Hero991-portrait.png"
     },
     {
       "id": "brody",
       "name": "Brody",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1001-portrait.png"
     },
     {
       "id": "yve",
       "name": "Yve",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1011-portrait.png"
     },
     {
       "id": "mathilda",
       "name": "Mathilda",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1021-portrait.png"
     },
     {
       "id": "paquito",
       "name": "Paquito",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1031-portrait.png"
     },
     {
       "id": "gloo",
       "name": "Gloo",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1041-portrait.png"
     },
     {
       "id": "beatrix",
       "name": "Beatrix",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1051-portrait.png"
     },
     {
       "id": "phoveus",
       "name": "Phoveus",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1061-portrait.png"
     },
     {
       "id": "natan",
       "name": "Natan",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1071-portrait.png"
     },
     {
       "id": "aulus",
       "name": "Aulus",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1081-portrait.png"
     },
     {
       "id": "aamon",
       "name": "Aamon",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1091-portrait.png"
     },
     {
       "id": "valentina",
       "name": "Valentina",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1101-portrait.png"
     },
     {
       "id": "edith",
       "name": "Edith",
-      "role": "Tank"
+      "role": "Tank",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1111-portrait.png"
     },
     {
       "id": "floryn",
       "name": "Floryn",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1121-portrait.png"
     },
     {
       "id": "yin",
       "name": "Yin",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1131-portrait.png"
     },
     {
       "id": "melissa",
       "name": "Melissa",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1141-portrait.png"
     },
     {
       "id": "xavier",
       "name": "Xavier",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1151-portrait.png"
     },
     {
       "id": "julian",
       "name": "Julian",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1161-portrait.png"
     },
     {
       "id": "fredrinn",
       "name": "Fredrinn",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1171-portrait.png"
     },
     {
       "id": "joy",
       "name": "Joy",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1181-portrait.png"
     },
     {
       "id": "novaria",
       "name": "Novaria",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1191-portrait.png"
     },
     {
       "id": "arlott",
       "name": "Arlott",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1201-portrait.png"
     },
     {
       "id": "ixia",
       "name": "Ixia",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1211-portrait.png"
     },
     {
       "id": "nolan",
       "name": "Nolan",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1221-portrait.png"
     },
     {
       "id": "cici",
       "name": "Cici",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1231-portrait.png"
     },
     {
       "id": "chip",
       "name": "Chip",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1241-portrait.png"
     },
     {
       "id": "zhuxin",
       "name": "Zhuxin",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1251-portrait.png"
     },
     {
       "id": "suyou",
       "name": "Suyou",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1261-portrait.png"
     },
     {
       "id": "lukas",
       "name": "Lukas",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1271-portrait.png"
     },
     {
       "id": "kalea",
       "name": "Kalea",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1281-portrait.png"
     },
     {
       "id": "zetian",
       "name": "Zetian",
-      "role": "Mage"
+      "role": "Mage",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1291-portrait.png"
     },
     {
       "id": "obsidia",
       "name": "Obsidia",
-      "role": "Marksman"
+      "role": "Marksman",
+      "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0b/Hero1301-portrait.png/revision/latest/scale-to-width-down/150?cb=20250928040037"
     },
     {
       "id": "sora",
       "name": "Sora",
-      "role": "Fighter"
+      "role": "Fighter",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1311-portrait.png"
     },
     {
       "id": "marcel",
       "name": "Marcel",
-      "role": "Support"
+      "role": "Support",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1321-portrait.png"
     },
     {
       "id": "hirara",
       "name": "Hirara",
-      "role": "Assassin"
+      "role": "Assassin",
+      "image_url": "https://mobile-legends.fandom.com/wiki/Special:FilePath/Hero1331-portrait.png"
     },
     {
       "id": "dori",
       "name": "Dori",
-      "role": ""
+      "role": "",
+      "image_url": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/skins/portraits/10786148-6573-4520-83f6-49dd8577712c-dori-base-portrait-1242-1.png"
     }
   ]
 }
-
