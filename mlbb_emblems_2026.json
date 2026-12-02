@@ -1,1 +1,171 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "hero_id": "all",
+      "name": "Basic Common Emblem",
+      "description": "Universal"
+    },
+    {
+      "hero_id": "all",
+      "name": "Custom Tank Emblem",
+      "description": "Tank"
+    },
+    {
+      "hero_id": "all",
+      "name": "Custom Assassin Emblem",
+      "description": "Assassin"
+    },
+    {
+      "hero_id": "all",
+      "name": "Custom Mage Emblem",
+      "description": "Mage"
+    },
+    {
+      "hero_id": "all",
+      "name": "Custom Fighter Emblem",
+      "description": "Fighter"
+    },
+    {
+      "hero_id": "all",
+      "name": "Custom Support Emblem",
+      "description": "Support"
+    },
+    {
+      "hero_id": "all",
+      "name": "Custom Marksman Emblem",
+      "description": "Marksman"
+    },
+    {
+      "hero_id": "all",
+      "name": "Agility",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Fatal",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Firmness",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Inspire",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Rupture",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Swift",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Thrill",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Vitality",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Bargain Hunter",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Festival of Blood",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Master Assassin",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Pull Yourself Together",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Seasoned Hunter",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Tenacity",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Weapon Master",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Wilderness Blessing",
+      "description": "Standard"
+    },
+    {
+      "hero_id": "all",
+      "name": "Brave Smite",
+      "description": "Core"
+    },
+    {
+      "hero_id": "all",
+      "name": "Concussive Blast",
+      "description": "Core"
+    },
+    {
+      "hero_id": "all",
+      "name": "Focusing Mark",
+      "description": "Core"
+    },
+    {
+      "hero_id": "all",
+      "name": "Impure Rage",
+      "description": "Core"
+    },
+    {
+      "hero_id": "all",
+      "name": "Killing Spree",
+      "description": "Core"
+    },
+    {
+      "hero_id": "all",
+      "name": "Lethal Ignition",
+      "description": "Core"
+    },
+    {
+      "hero_id": "all",
+      "name": "Quantum Charge",
+      "description": "Core"
+    },
+    {
+      "hero_id": "all",
+      "name": "Temporal Reign",
+      "description": "Core"
+    },
+    {
+      "hero_id": "all",
+      "name": "War Cry",
+      "description": "Core"
+    },
+    {
+      "hero_id": "all",
+      "name": "Weakness Finder",
+      "description": "Core"
+    }
+  ]
+}
 
