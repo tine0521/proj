@@ -1,1 +1,8 @@
+{
+  "schema_version": 1,
+  "enabled": false,
+  "version_code": 1,
+  "version_name": "1.0",
+  "message": "A new version is available."
+}
 
