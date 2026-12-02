@@ -1,1 +1,5911 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "hero_id": "miya",
+      "name": "Moonlight Archer",
+      "description": "Default"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Burning Bow",
+      "description": "Common"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Christmas Carnival",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Captain Thorns",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Honor",
+      "description": "Common"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Modena Butterfly",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Sweet Fantasy",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Suzuhime",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Jungle Ranger",
+      "description": "Common"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Moon Priestess",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Doom Catalyst",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Atomic Pop Miya",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Dragon of Verdant Wind",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Nightowl Huntress",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "miya",
+      "name": "Arrow of Spring",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "balmond",
+      "name": "Bloody Beast",
+      "description": "Default"
+    },
+    {
+      "hero_id": "balmond",
+      "name": "Power Source",
+      "description": "Common"
+    },
+    {
+      "hero_id": "balmond",
+      "name": "Ghoul's Fury",
+      "description": "Common"
+    },
+    {
+      "hero_id": "balmond",
+      "name": "Savage Hunter",
+      "description": "Common"
+    },
+    {
+      "hero_id": "balmond",
+      "name": "God of Mountains",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "balmond",
+      "name": "Savage Pointguard",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "balmond",
+      "name": "Bioroid",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "balmond",
+      "name": "Infernal Warlord",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "balmond",
+      "name": "Razor Edge",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "balmond",
+      "name": "Ironhide Berserker",
+      "description": "Common"
+    },
+    {
+      "hero_id": "balmond",
+      "name": "Vulcan Lionheart",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "saber",
+      "name": "Wandering Sword",
+      "description": "Default"
+    },
+    {
+      "hero_id": "saber",
+      "name": "Golden Flash",
+      "description": "Common"
+    },
+    {
+      "hero_id": "saber",
+      "name": "Force Warrior",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "saber",
+      "name": "Codename - Storm",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "saber",
+      "name": "Fullmetal Ronin",
+      "description": "Common"
+    },
+    {
+      "hero_id": "saber",
+      "name": "S.A.B.E.R. Regulator",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "saber",
+      "name": "Onimaru",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "saber",
+      "name": "Silver Edge",
+      "description": "Common"
+    },
+    {
+      "hero_id": "saber",
+      "name": "Iron Hound",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "saber",
+      "name": "Exorcist Saber",
+      "description": "The Exorcists"
+    },
+    {
+      "hero_id": "alice",
+      "name": "Queen of Blood",
+      "description": "Default"
+    },
+    {
+      "hero_id": "alice",
+      "name": "Spirit Woman",
+      "description": "Common"
+    },
+    {
+      "hero_id": "alice",
+      "name": "Wizardry Teacher",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "alice",
+      "name": "Divine Owl",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "alice",
+      "name": "Steam Glider",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "alice",
+      "name": "Jade Empress",
+      "description": "Common"
+    },
+    {
+      "hero_id": "alice",
+      "name": "Darknet Temptress",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "alice",
+      "name": "Dreaming Monarch",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "nana",
+      "name": "Sweet Leonin",
+      "description": "Default"
+    },
+    {
+      "hero_id": "nana",
+      "name": "Clockwork Maid",
+      "description": "Common"
+    },
+    {
+      "hero_id": "nana",
+      "name": "Graveyard Party",
+      "description": "Common"
+    },
+    {
+      "hero_id": "nana",
+      "name": "Slumber Party",
+      "description": "Common"
+    },
+    {
+      "hero_id": "nana",
+      "name": "Wind Fairy",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "nana",
+      "name": "Mecha Baby",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "nana",
+      "name": "Summer Fun",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "nana",
+      "name": "Aqua Pura",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "nana",
+      "name": "Cyclone Clash",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "nana",
+      "name": "Mistbender Nana",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "nana",
+      "name": "Spirit Artisan",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "nana",
+      "name": "Stardust Dreamer",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "tigreal",
+      "name": "Warrior of Dawn",
+      "description": "Default"
+    },
+    {
+      "hero_id": "tigreal",
+      "name": "Dark Guardian",
+      "description": "Common"
+    },
+    {
+      "hero_id": "tigreal",
+      "name": "Fallen Guard",
+      "description": "Common"
+    },
+    {
+      "hero_id": "tigreal",
+      "name": "Wyrmslayer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "tigreal",
+      "name": "Lightborn - Defender",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "tigreal",
+      "name": "Steel Guardian",
+      "description": "Common"
+    },
+    {
+      "hero_id": "tigreal",
+      "name": "Gold Baron",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "tigreal",
+      "name": "Galactic Marshal",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "tigreal",
+      "name": "Pasha of Justice",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "tigreal",
+      "name": "Celestial General",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "alucard",
+      "name": "Demon Hunter",
+      "description": "Default"
+    },
+    {
+      "hero_id": "alucard",
+      "name": "Lone Hero",
+      "description": "Common"
+    },
+    {
+      "hero_id": "alucard",
+      "name": "Fiery Inferno",
+      "description": "Common"
+    },
+    {
+      "hero_id": "alucard",
+      "name": "Child of the Fall",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "alucard",
+      "name": "Viscount ",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "alucard",
+      "name": "Romantic Fantasy",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "alucard",
+      "name": "Obsidian Blade",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "alucard",
+      "name": "Empire Agent",
+      "description": "Common"
+    },
+    {
+      "hero_id": "alucard",
+      "name": "Lightborn - Striker",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "alucard",
+      "name": "Obi-Wan Kenobi",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "alucard",
+      "name": "Demon's Bane",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "karina",
+      "name": "Shadow Blade",
+      "description": "Default"
+    },
+    {
+      "hero_id": "karina",
+      "name": "Phantom Blade",
+      "description": "Common"
+    },
+    {
+      "hero_id": "karina",
+      "name": "Christmas Carnival",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "karina",
+      "name": "Black Pearl",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "karina",
+      "name": "Spider Lily",
+      "description": "Common"
+    },
+    {
+      "hero_id": "karina",
+      "name": "Doom Duelist",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "karina",
+      "name": "Leona",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "karina",
+      "name": "Gemini - Halo",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "karina",
+      "name": "Blood Moon",
+      "description": "Common"
+    },
+    {
+      "hero_id": "karina",
+      "name": "Cutting Edge",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "karina",
+      "name": "Keyforged Champion",
+      "description": "Common"
+    },
+    {
+      "hero_id": "karina",
+      "name": "Immortal Redeemer",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "akai",
+      "name": "Panda Warrior",
+      "description": "Default"
+    },
+    {
+      "hero_id": "akai",
+      "name": "Summer Party",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "akai",
+      "name": "Monk",
+      "description": "Common"
+    },
+    {
+      "hero_id": "akai",
+      "name": "Akazonae Samurai",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "akai",
+      "name": "Imperial Assassin",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "akai",
+      "name": "Stream Recluse",
+      "description": "Common"
+    },
+    {
+      "hero_id": "akai",
+      "name": "Street Enforcer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "akai",
+      "name": "Kung Fu Panda",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "akai",
+      "name": "Pumpkin Brawler",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "akai",
+      "name": "Marvelous Maestro",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "franco",
+      "name": "Frozen Warrior",
+      "description": "Default"
+    },
+    {
+      "hero_id": "franco",
+      "name": "Masterchef",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "franco",
+      "name": "Apocalypse",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "franco",
+      "name": "Locomotive",
+      "description": "Common"
+    },
+    {
+      "hero_id": "franco",
+      "name": "Wheatfield Nightmare",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "franco",
+      "name": "Valhalla Ruler",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "franco",
+      "name": "Blazing Axe",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "franco",
+      "name": "Bone Crusher",
+      "description": "Common"
+    },
+    {
+      "hero_id": "franco",
+      "name": "King of Hell",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "franco",
+      "name": "Quantum Vanguard",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "franco",
+      "name": "Captain of the Lost",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "bane",
+      "name": "Frozen King",
+      "description": "Default"
+    },
+    {
+      "hero_id": "bane",
+      "name": "Castle Master",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "bane",
+      "name": "Deep Sea Monster",
+      "description": "Common"
+    },
+    {
+      "hero_id": "bane",
+      "name": "Warlord",
+      "description": "Common"
+    },
+    {
+      "hero_id": "bane",
+      "name": "Underworld Outlaw",
+      "description": "Common"
+    },
+    {
+      "hero_id": "bane",
+      "name": "Soul Defiler",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "bane",
+      "name": "Lord of Scalding Seas",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "bane",
+      "name": "Mr. Krabs",
+      "description": "SpongeBob"
+    },
+    {
+      "hero_id": "bruno",
+      "name": "The Protector",
+      "description": "Default"
+    },
+    {
+      "hero_id": "bruno",
+      "name": "Vanguard Elite",
+      "description": "Common"
+    },
+    {
+      "hero_id": "bruno",
+      "name": "Best DJ",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "bruno",
+      "name": "Street Football",
+      "description": "Common"
+    },
+    {
+      "hero_id": "bruno",
+      "name": "The Falcon",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "bruno",
+      "name": "Firebolt",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "bruno",
+      "name": "Street Hype",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "bruno",
+      "name": "Halo Striker",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "bruno",
+      "name": "Neymar Jr",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "bruno",
+      "name": "The Purifier",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "bruno",
+      "name": "Roaring Step",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "clint",
+      "name": "West Justice",
+      "description": "Default"
+    },
+    {
+      "hero_id": "clint",
+      "name": "Summer Blast",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "clint",
+      "name": "Guns and Roses",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "clint",
+      "name": "Rock and Roll",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "clint",
+      "name": "Badminton Champion",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "clint",
+      "name": "Witch Hunter",
+      "description": "Common"
+    },
+    {
+      "hero_id": "clint",
+      "name": "Shadow Omen",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "clint",
+      "name": "Operator CL",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "clint",
+      "name": "Crimson Blast",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "clint",
+      "name": "Captain of the Reefs",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "clint",
+      "name": "Scarlet Musketeer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "clint",
+      "name": "Dragon's Maw",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "clint",
+      "name": "Vessel of Ruin",
+      "description": "Soul Vessels"
+    },
+    {
+      "hero_id": "rafaela",
+      "name": "Wings of Holiness",
+      "description": "Default"
+    },
+    {
+      "hero_id": "rafaela",
+      "name": "Fertility Goddess",
+      "description": "Common"
+    },
+    {
+      "hero_id": "rafaela",
+      "name": "Flower Fairy",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "rafaela",
+      "name": "Biomedic",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "rafaela",
+      "name": "S.A.B.E.R. Savior",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "rafaela",
+      "name": "Star Chaser",
+      "description": "Common"
+    },
+    {
+      "hero_id": "rafaela",
+      "name": "Angelic Sonata",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "rafaela",
+      "name": "Seraphic Selfie",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "rafaela",
+      "name": "Bloom of Abundance",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "eudora",
+      "name": "Lightning Weaver",
+      "description": "Default"
+    },
+    {
+      "hero_id": "eudora",
+      "name": "Lightning Magister",
+      "description": "Common"
+    },
+    {
+      "hero_id": "eudora",
+      "name": "Christmas Carnival",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "eudora",
+      "name": "Emerald Enchantress",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "eudora",
+      "name": "Vivo Selfie Goddess",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "eudora",
+      "name": "Countess Scarlet",
+      "description": "Common"
+    },
+    {
+      "hero_id": "eudora",
+      "name": "Cosmic Voyage",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "eudora",
+      "name": "Atomic Pop Eudora",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "eudora",
+      "name": "Dragon of Azure Water",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "eudora",
+      "name": "Midnight's Allure",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Spear of the Dragon",
+      "description": "Default"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Elite Warrior",
+      "description": "Common"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Glorious General",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Eastern Warrior",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Blazing Lancer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Changbanpo Commander",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Christmas Carnival",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Loyal Spear",
+      "description": "Common"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Summer Waves",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Empyrean Paladin",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Storm Rider",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Dragon of Prosperity",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "zilong",
+      "name": "Ascendant of Flame",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Blade Dancer",
+      "description": "Default"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Campus Youth",
+      "description": "Common"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Punk Princess",
+      "description": "Common"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Skylark",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Royal Cavalry",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Summer Rescue",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Lightborn - Ranger",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Christmas Carnival",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Imperial Warrior",
+      "description": "Common"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Blade of Kibou",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Heart Afloat",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Mikasa",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "Galactic Starhawk",
+      "description": "Legend"
+    },
+    {
+      "hero_id": "fanny",
+      "name": "P.ACE Fanny",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "layla",
+      "name": "Energy Gunner",
+      "description": "Default"
+    },
+    {
+      "hero_id": "layla",
+      "name": "Green Flash",
+      "description": "Common"
+    },
+    {
+      "hero_id": "layla",
+      "name": "Bunny Babe",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "layla",
+      "name": "Cannon and Roses",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "layla",
+      "name": "Blue Specter",
+      "description": "Common"
+    },
+    {
+      "hero_id": "layla",
+      "name": "Classic Malefic Gunner",
+      "description": "Common"
+    },
+    {
+      "hero_id": "layla",
+      "name": "S.A.B.E.R. Breacher",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "layla",
+      "name": "Blazing Gun",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "layla",
+      "name": "Miss Hikari",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "layla",
+      "name": "Twilight Waltz",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "layla",
+      "name": "Paranormal Operative",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "layla",
+      "name": "The Beacon",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "layla",
+      "name": "Prismatic Rhythm",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "minotaur",
+      "name": "Son of Minos",
+      "description": "Default"
+    },
+    {
+      "hero_id": "minotaur",
+      "name": "Bursting Yama",
+      "description": "Common"
+    },
+    {
+      "hero_id": "minotaur",
+      "name": "Orbiter",
+      "description": "Common"
+    },
+    {
+      "hero_id": "minotaur",
+      "name": "Sacred Hammer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "minotaur",
+      "name": "Taurus",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "minotaur",
+      "name": "Dreadnought",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "minotaur",
+      "name": "Nether Overseer",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "lolita",
+      "name": "Steel Elf",
+      "description": "Default"
+    },
+    {
+      "hero_id": "lolita",
+      "name": "Soldier in Training",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lolita",
+      "name": "Impish Trickster",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lolita",
+      "name": "Lion Dance",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lolita",
+      "name": "Special Op",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lolita",
+      "name": "Genki Slam",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lolita",
+      "name": "Starwatcher",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "lolita",
+      "name": "Astro Mallet",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lolita",
+      "name": "Angelic Fan",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "hayabusa",
+      "name": "Crimson Shadow",
+      "description": "Default"
+    },
+    {
+      "hero_id": "hayabusa",
+      "name": "Spacetime Shadow",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hayabusa",
+      "name": "Future Enforcer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hayabusa",
+      "name": "Sushi Master",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "hayabusa",
+      "name": "Experiment 21",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "hayabusa",
+      "name": "Shadow of Obscurity",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "hayabusa",
+      "name": "Biological Weapon",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "hayabusa",
+      "name": "Shura",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "hayabusa",
+      "name": "Techie Ninja",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hayabusa",
+      "name": "Exorcist Hayabusa",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "hayabusa",
+      "name": "Kakashi Hatake",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "hayabusa",
+      "name": "Kitsune's Shadow",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "freya",
+      "name": "Valkyrie",
+      "description": "Default"
+    },
+    {
+      "hero_id": "freya",
+      "name": "Dark Rose",
+      "description": "Common"
+    },
+    {
+      "hero_id": "freya",
+      "name": "Dragon Hunter",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "freya",
+      "name": "Beach Sweetheart",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "freya",
+      "name": "War Angel",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "freya",
+      "name": "Gladiator",
+      "description": "Common"
+    },
+    {
+      "hero_id": "freya",
+      "name": "Christmas Carnival",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "freya",
+      "name": "Raven Shogun",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "freya",
+      "name": "S.A.B.E.R. Manhunter",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "freya",
+      "name": "Galactic Vanquisher",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "freya",
+      "name": "Starborn Resolve",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "gord",
+      "name": "Professor of the Mystics",
+      "description": "Default"
+    },
+    {
+      "hero_id": "gord",
+      "name": "Professor of Hell",
+      "description": "Common"
+    },
+    {
+      "hero_id": "gord",
+      "name": "Christmas Carnival",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "gord",
+      "name": "Conqueror",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "gord",
+      "name": "No.1 Controller",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "gord",
+      "name": "New Baron",
+      "description": "Common"
+    },
+    {
+      "hero_id": "gord",
+      "name": "Cyber Hacker",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "gord",
+      "name": "Imperator Vitalis",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "gord",
+      "name": "Techno Hazard",
+      "description": "Special"
+    },
+    {
+      "hero_id": "natalia",
+      "name": "Bright Claw",
+      "description": "Default"
+    },
+    {
+      "hero_id": "natalia",
+      "name": "Glass Blade",
+      "description": "Common"
+    },
+    {
+      "hero_id": "natalia",
+      "name": "Phantom Dancer",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "natalia",
+      "name": "Deadly Mamba",
+      "description": "Common"
+    },
+    {
+      "hero_id": "natalia",
+      "name": "Midnight Raven",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "natalia",
+      "name": "Grim Strangler",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "natalia",
+      "name": "Cyber Spectre",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "natalia",
+      "name": "Warrioress Paragon",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "natalia",
+      "name": "Soul Huntress",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "kagura",
+      "name": "Onmyouji Master",
+      "description": "Default"
+    },
+    {
+      "hero_id": "kagura",
+      "name": "Flower Season",
+      "description": "Common"
+    },
+    {
+      "hero_id": "kagura",
+      "name": "Cherry Witch",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "kagura",
+      "name": "Summer Festival",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "kagura",
+      "name": "Dragon Maiden",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "kagura",
+      "name": "Rainy Walk",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "kagura",
+      "name": "Water Lily",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "kagura",
+      "name": "Exorcist Kagura",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "kagura",
+      "name": "Beyond the Clouds Kagura",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "kagura",
+      "name": "Jade Blossom",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "kagura",
+      "name": "Lady Parasol",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "kagura",
+      "name": "Feast of Eternity",
+      "description": "Legend"
+    },
+    {
+      "hero_id": "chou",
+      "name": "Kung Fu Boy",
+      "description": "Default"
+    },
+    {
+      "hero_id": "chou",
+      "name": "Hip-hop Boy",
+      "description": "Common"
+    },
+    {
+      "hero_id": "chou",
+      "name": "Dragon Boy",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "chou",
+      "name": "King of Muay Thai",
+      "description": "Common"
+    },
+    {
+      "hero_id": "chou",
+      "name": "Furious Tiger",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "chou",
+      "name": "Iori Yagami",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "chou",
+      "name": "Go Ballistic",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "chou",
+      "name": "Thunderfist",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "chou",
+      "name": "S.T.U.N. Chou",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "chou",
+      "name": "Dragon Shiryu",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "chou",
+      "name": "Libra Shiryu",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "chou",
+      "name": "ECHO",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "chou",
+      "name": "Northern Fist",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "chou",
+      "name": "Ken (Outfit 2)",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "chou",
+      "name": "Starforger's Glory",
+      "description": "Special"
+    },
+    {
+      "hero_id": "sun",
+      "name": "Monkey King",
+      "description": "Default"
+    },
+    {
+      "hero_id": "sun",
+      "name": "Battle Buddha",
+      "description": "Common"
+    },
+    {
+      "hero_id": "sun",
+      "name": "Rock Star",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "sun",
+      "name": "Street Legend",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "sun",
+      "name": "Simian Curse",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "sun",
+      "name": "Celestial Outlaw",
+      "description": "Common"
+    },
+    {
+      "hero_id": "sun",
+      "name": "Spring Blessings",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "sun",
+      "name": "Wicked Flames",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "sun",
+      "name": "Queller of Chaos",
+      "description": "Annual StarLight"
+    },
+    {
+      "hero_id": "sun",
+      "name": "Celestial Rebel",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "alpha",
+      "name": "Blade of Enmity",
+      "description": "Default"
+    },
+    {
+      "hero_id": "alpha",
+      "name": "Onimusha Commander",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "alpha",
+      "name": "Fierce Dragon",
+      "description": "Common"
+    },
+    {
+      "hero_id": "alpha",
+      "name": "Sea Gladiator",
+      "description": "Common"
+    },
+    {
+      "hero_id": "alpha",
+      "name": "Crimson Warrior",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "alpha",
+      "name": "General Void",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "alpha",
+      "name": "Star Enforcer",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "alpha",
+      "name": "Mecha-King Perseus",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "alpha",
+      "name": "Revenant of Roses",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "alpha",
+      "name": "Edict of the Sands",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "ruby",
+      "name": "Little Red Hood",
+      "description": "Default"
+    },
+    {
+      "hero_id": "ruby",
+      "name": "Cat Girl",
+      "description": "Common"
+    },
+    {
+      "hero_id": "ruby",
+      "name": "Hidden Orchid Butterfly",
+      "description": "Common"
+    },
+    {
+      "hero_id": "ruby",
+      "name": "Edelweiss",
+      "description": "Common"
+    },
+    {
+      "hero_id": "ruby",
+      "name": "Lady Zombie",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "ruby",
+      "name": "Pirate Parrot",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "ruby",
+      "name": "Prismatic Plume",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "ruby",
+      "name": "Mecha Maiden",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "ruby",
+      "name": "Soul Reaper",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "ruby",
+      "name": "Crescent Dervish",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "ruby",
+      "name": "Neon Edge",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "ruby",
+      "name": "Exorcist Ruby",
+      "description": "The Exorcists"
+    },
+    {
+      "hero_id": "yisunshin",
+      "name": "Paenlong Legend",
+      "description": "Default"
+    },
+    {
+      "hero_id": "yisunshin",
+      "name": "Major General",
+      "description": "Common"
+    },
+    {
+      "hero_id": "yisunshin",
+      "name": "Apocalypse Agent",
+      "description": "Common"
+    },
+    {
+      "hero_id": "yisunshin",
+      "name": "Roguish Ranger",
+      "description": "Common"
+    },
+    {
+      "hero_id": "yisunshin",
+      "name": "Lone Destructor",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "yisunshin",
+      "name": "Azure Sentry",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "yisunshin",
+      "name": "Fleet Warden",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "yisunshin",
+      "name": "Surging Torrent",
+      "description": "Common"
+    },
+    {
+      "hero_id": "yisunshin",
+      "name": "Wavebreaker",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "moskov",
+      "name": "Spear of Quiescence",
+      "description": "Default"
+    },
+    {
+      "hero_id": "moskov",
+      "name": "Spear of Bone Dragon",
+      "description": "Common"
+    },
+    {
+      "hero_id": "moskov",
+      "name": "Snake Eye Commander",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "moskov",
+      "name": "Yasha",
+      "description": "Common"
+    },
+    {
+      "hero_id": "moskov",
+      "name": "Javelin Champion",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "moskov",
+      "name": "Twilight Dragon",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "moskov",
+      "name": "Decapitator",
+      "description": "Common"
+    },
+    {
+      "hero_id": "moskov",
+      "name": "Blood Spear",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "moskov",
+      "name": "Doom Incarnate",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "moskov",
+      "name": "Violet Spear",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "moskov",
+      "name": "Infernal Wyrmlord",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "moskov",
+      "name": "Harbinger of Chaos",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "johnson",
+      "name": "Wild Engine",
+      "description": "Default"
+    },
+    {
+      "hero_id": "johnson",
+      "name": "Fire Chief",
+      "description": "Common"
+    },
+    {
+      "hero_id": "johnson",
+      "name": "S.A.B.E.R. Automata",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "johnson",
+      "name": "Jeepney Racer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "johnson",
+      "name": "Wreck King",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "johnson",
+      "name": "Death Ride",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "johnson",
+      "name": "Optimus Prime",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "johnson",
+      "name": "Starblazer",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "johnson",
+      "name": "Sovereign of Realms",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "johnson",
+      "name": "Midnight Pursuit",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "cyclops",
+      "name": "Starsoul Magician",
+      "description": "Default"
+    },
+    {
+      "hero_id": "cyclops",
+      "name": "Exorcist",
+      "description": "Common"
+    },
+    {
+      "hero_id": "cyclops",
+      "name": "Super Adventurer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "cyclops",
+      "name": "S.A.B.E.R. Enforcer",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "cyclops",
+      "name": "Deep Sea Rescuer",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "cyclops",
+      "name": "Zombie Bambino",
+      "description": "Common"
+    },
+    {
+      "hero_id": "cyclops",
+      "name": "Master Yoda",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "cyclops",
+      "name": "Straw Doll",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "cyclops",
+      "name": "Yokai Warlock",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "cyclops",
+      "name": "SpongeBob",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "estes",
+      "name": "Moon Elf King",
+      "description": "Default"
+    },
+    {
+      "hero_id": "estes",
+      "name": "Holy Priest",
+      "description": "Common"
+    },
+    {
+      "hero_id": "estes",
+      "name": "Galaxy Dominator",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "estes",
+      "name": "White Crane",
+      "description": "Common"
+    },
+    {
+      "hero_id": "estes",
+      "name": "Crow Bishop",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "estes",
+      "name": "Rattan Dragon",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "estes",
+      "name": "Blacklist International",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "estes",
+      "name": "Arcane Magistrate",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "estes",
+      "name": "SPARKLE Estes",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "hilda",
+      "name": "Power of Megalith",
+      "description": "Default"
+    },
+    {
+      "hero_id": "hilda",
+      "name": "Power of Wildness",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hilda",
+      "name": "Flower of the Wastes",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hilda",
+      "name": "Sacred Guard",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hilda",
+      "name": "Aries",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "hilda",
+      "name": "Bass Craze",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "hilda",
+      "name": "Guardian Battalion",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "aurora",
+      "name": "Maiden of the Glacier",
+      "description": "Default"
+    },
+    {
+      "hero_id": "aurora",
+      "name": "Nature's Throne",
+      "description": "Common"
+    },
+    {
+      "hero_id": "aurora",
+      "name": "Heartbreak Empress",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "aurora",
+      "name": "Foxy Lady",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "aurora",
+      "name": "Aquarius",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "aurora",
+      "name": "Kula Diamond",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "aurora",
+      "name": "Veil of the Celestials",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "aurora",
+      "name": "Candle's Vigil",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "aurora",
+      "name": "Emerald Luminary",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "lapulapu",
+      "name": "Courageous Blade",
+      "description": "Default"
+    },
+    {
+      "hero_id": "lapulapu",
+      "name": "Ancestral Blade",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lapulapu",
+      "name": "Imperial Champion",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lapulapu",
+      "name": "Vulcan",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lapulapu",
+      "name": "Special Force",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lapulapu",
+      "name": "Son of the Wild",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lapulapu",
+      "name": "Adlaw's Chosen",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "lapulapu",
+      "name": "Crystalfang Warchief",
+      "description": "Special"
+    },
+    {
+      "hero_id": "lapulapu",
+      "name": "Aurora Gaming PH",
+      "description": "Champion"
+    },
+    {
+      "hero_id": "vexana",
+      "name": "Shimmer of Hope",
+      "description": "Default"
+    },
+    {
+      "hero_id": "vexana",
+      "name": "Lucent Beacon",
+      "description": "Common"
+    },
+    {
+      "hero_id": "vexana",
+      "name": "Sanguine Rose",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "vexana",
+      "name": "Cursed Shackle",
+      "description": "Common"
+    },
+    {
+      "hero_id": "vexana",
+      "name": "Circus Magician",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "vexana",
+      "name": "The Sun Empress",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "vexana",
+      "name": "Twisted Fairytale",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "vexana",
+      "name": "Twilight Star",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "vexana",
+      "name": "Super Processor",
+      "description": "Special"
+    },
+    {
+      "hero_id": "vexana",
+      "name": "Eternal Vows",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "roger",
+      "name": "Dire Wolf Hunter",
+      "description": "Default"
+    },
+    {
+      "hero_id": "roger",
+      "name": "Dark Gent",
+      "description": "Common"
+    },
+    {
+      "hero_id": "roger",
+      "name": "Dr Beast",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "roger",
+      "name": "Anubis",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "roger",
+      "name": "Phantom Hunter",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "roger",
+      "name": "Cyborg Werewolf",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "roger",
+      "name": "Phantom Ranger",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "roger",
+      "name": "Fiend Haunter",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "roger",
+      "name": "Grimlock",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "roger",
+      "name": "Invoker's Restraint",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "roger",
+      "name": "Ashbone Gunslinger",
+      "description": "Special"
+    },
+    {
+      "hero_id": "karrie",
+      "name": "Lost Star",
+      "description": "Default"
+    },
+    {
+      "hero_id": "karrie",
+      "name": "Rising Star",
+      "description": "Common"
+    },
+    {
+      "hero_id": "karrie",
+      "name": "Bladed Mantis",
+      "description": "Common"
+    },
+    {
+      "hero_id": "karrie",
+      "name": "Dragon Queen",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "karrie",
+      "name": "Jester",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "karrie",
+      "name": "Hawkwatch",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "karrie",
+      "name": "Gill-girl",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "karrie",
+      "name": "Neon Lightwheel",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "karrie",
+      "name": "Wheel of Justice",
+      "description": "Common"
+    },
+    {
+      "hero_id": "karrie",
+      "name": "Ice Talon",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "karrie",
+      "name": "Breath of Naraka",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "karrie",
+      "name": "Quantum Razor",
+      "description": "MPL"
+    },
+    {
+      "hero_id": "gatotkaca",
+      "name": "Mighty Legend",
+      "description": "Default"
+    },
+    {
+      "hero_id": "gatotkaca",
+      "name": "Mighty Guardian",
+      "description": "Common"
+    },
+    {
+      "hero_id": "gatotkaca",
+      "name": "Arhat King",
+      "description": "Common"
+    },
+    {
+      "hero_id": "gatotkaca",
+      "name": "Sentinel",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "gatotkaca",
+      "name": "Spark",
+      "description": "Common"
+    },
+    {
+      "hero_id": "gatotkaca",
+      "name": "Hip-hop Boxer",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "gatotkaca",
+      "name": "Tide Preserver",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "gatotkaca",
+      "name": "Nutcracker Monarch",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "gatotkaca",
+      "name": "Solar Spark",
+      "description": "Special"
+    },
+    {
+      "hero_id": "harley",
+      "name": "Mage Genius",
+      "description": "Default"
+    },
+    {
+      "hero_id": "harley",
+      "name": "Naughty Joker",
+      "description": "Common"
+    },
+    {
+      "hero_id": "harley",
+      "name": "Royal Magister",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "harley",
+      "name": "Referee",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "harley",
+      "name": "Great Inventor",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "harley",
+      "name": "V.E.N.O.M. Octopus",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "harley",
+      "name": "Dream Caster",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "harley",
+      "name": "Pulsar Prodigy",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "harley",
+      "name": "Star Magician",
+      "description": "Common"
+    },
+    {
+      "hero_id": "harley",
+      "name": "Dreaming Koi",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "harley",
+      "name": "Morning Bloom",
+      "description": "Special"
+    },
+    {
+      "hero_id": "irithel",
+      "name": "Jungle Heart",
+      "description": "Default"
+    },
+    {
+      "hero_id": "irithel",
+      "name": "Silver Cyclone",
+      "description": "Common"
+    },
+    {
+      "hero_id": "irithel",
+      "name": "Hellfire",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "irithel",
+      "name": "Nightarrow",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "irithel",
+      "name": "Sagittarius",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "irithel",
+      "name": "Astral Wanderer",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "irithel",
+      "name": "Monster SP Rider",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "irithel",
+      "name": "Checkered Knight",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "irithel",
+      "name": "Nether Hunter",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "grock",
+      "name": "Fortress Titan",
+      "description": "Default"
+    },
+    {
+      "hero_id": "grock",
+      "name": "Grave Guardian",
+      "description": "Common"
+    },
+    {
+      "hero_id": "grock",
+      "name": "Castle Guard",
+      "description": "Common"
+    },
+    {
+      "hero_id": "grock",
+      "name": "V.E.N.O.M. Monitor Lizard",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "grock",
+      "name": "Iceland Golem",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "grock",
+      "name": "Codename: Rhino",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "grock",
+      "name": "Ancient Totem",
+      "description": "Common"
+    },
+    {
+      "hero_id": "grock",
+      "name": "Wasteland Psycho",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "grock",
+      "name": "Doomspire Titan",
+      "description": "Special"
+    },
+    {
+      "hero_id": "grock",
+      "name": "Tremor of the Deep",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "grock",
+      "name": "Colossus of Light",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "argus",
+      "name": "Dark Angel",
+      "description": "Default"
+    },
+    {
+      "hero_id": "argus",
+      "name": "Light of Dawn",
+      "description": "Common"
+    },
+    {
+      "hero_id": "argus",
+      "name": "Dark Draconic",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "argus",
+      "name": "Catastrophe",
+      "description": "Common"
+    },
+    {
+      "hero_id": "argus",
+      "name": "Not Available",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "argus",
+      "name": "Darth Vader",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "argus",
+      "name": "Winged Nightmare",
+      "description": "Common"
+    },
+    {
+      "hero_id": "argus",
+      "name": "Raiden Maru",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "odette",
+      "name": "Swan Princess",
+      "description": "Default"
+    },
+    {
+      "hero_id": "odette",
+      "name": "Black Swan",
+      "description": "Common"
+    },
+    {
+      "hero_id": "odette",
+      "name": "Christmas Carnival",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "odette",
+      "name": "Mermaid Princess",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "odette",
+      "name": "Butterfly Goddess",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "odette",
+      "name": "Virgo",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "odette",
+      "name": "Auspicious Charm",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "odette",
+      "name": "Sage of the Currents",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "odette",
+      "name": "Wisdom of the Stars",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "odette",
+      "name": "Song of Devotion",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Blade of Roses",
+      "description": "Default"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Masked Knight",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Christmas Carnival",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Royal Matador",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Dark Earl",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Pisces",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Floral Knight",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Swordmaster",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Bren Esports",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Empyrean Flame",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Marquess of Blades",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Guardian of the Shrine",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "lancelot",
+      "name": "Blade of Devotion",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "diggie",
+      "name": "Timekeeper",
+      "description": "Default"
+    },
+    {
+      "hero_id": "diggie",
+      "name": "Pigeoneer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "diggie",
+      "name": "Constellation",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "diggie",
+      "name": "Circus Clown",
+      "description": "Common"
+    },
+    {
+      "hero_id": "diggie",
+      "name": "Fairytaler",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "diggie",
+      "name": "Underwood Steward",
+      "description": "Common"
+    },
+    {
+      "hero_id": "diggie",
+      "name": "Owlet Shrinekeeper",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "hylos",
+      "name": "Grand Warden",
+      "description": "Default"
+    },
+    {
+      "hero_id": "hylos",
+      "name": "Abyssal Shaman",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hylos",
+      "name": "Phantom Seer",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "hylos",
+      "name": "Jungle Watcher",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hylos",
+      "name": "Iron Steed",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "hylos",
+      "name": "Bloodhoof Marauder",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hylos",
+      "name": "Lord of the Tundra",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "zhask",
+      "name": "The King of Swarms",
+      "description": "Default"
+    },
+    {
+      "hero_id": "zhask",
+      "name": "Crystallized Predator",
+      "description": "Common"
+    },
+    {
+      "hero_id": "zhask",
+      "name": "Bone Flamen",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "zhask",
+      "name": "Cancer",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "zhask",
+      "name": "Extraterrestrial",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "zhask",
+      "name": "Death's Shadow",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "zhask",
+      "name": "Icespawn Scourge",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "helcurt",
+      "name": "Shadowbringer",
+      "description": "Default"
+    },
+    {
+      "hero_id": "helcurt",
+      "name": "Exoracial Executer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "helcurt",
+      "name": "Ice Scythe",
+      "description": "Common"
+    },
+    {
+      "hero_id": "helcurt",
+      "name": "Evolved Predator",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "helcurt",
+      "name": "Scorpio",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "helcurt",
+      "name": "Dream Prowler",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "helcurt",
+      "name": "Cyber Infiltrator",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "helcurt",
+      "name": "Kaiju of the Deep",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "pharsa",
+      "name": "Wings of Vengeance",
+      "description": "Default"
+    },
+    {
+      "hero_id": "pharsa",
+      "name": "Wings of Heaven",
+      "description": "Common"
+    },
+    {
+      "hero_id": "pharsa",
+      "name": "Peafowl's Dance",
+      "description": "Common"
+    },
+    {
+      "hero_id": "pharsa",
+      "name": "Indigo Aviatrix",
+      "description": "Common"
+    },
+    {
+      "hero_id": "pharsa",
+      "name": "Enchanting Witch ",
+      "description": "Common"
+    },
+    {
+      "hero_id": "pharsa",
+      "name": "Empress Phoenix",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "pharsa",
+      "name": "Samba Muse",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "pharsa",
+      "name": "Peony Bloom",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "pharsa",
+      "name": "Hierophant",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "pharsa",
+      "name": "Neon Shingetsu",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "pharsa",
+      "name": "Neobeast Pharsa",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "pharsa",
+      "name": "Seasworn Oracle",
+      "description": "Atomic"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Deadly Sniper",
+      "description": "Default"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Royal Musketeer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "General Rosa",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Cheergunner",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Stellaris Ghost",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Dangerous Love",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Angelic Agent",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Lethal Lady",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Falcon Mistress",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Hawk-eyed Sniper",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Deadeye Spectre",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Meowkin Hunter",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Duchess of Tides",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "lesley",
+      "name": "Eye of the Sands",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "jawhead",
+      "name": "Steel Sweetheart",
+      "description": "Default"
+    },
+    {
+      "hero_id": "jawhead",
+      "name": "Girl Scout",
+      "description": "Common"
+    },
+    {
+      "hero_id": "jawhead",
+      "name": "Space Explorer",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "jawhead",
+      "name": "Foo Quarterback",
+      "description": "Common"
+    },
+    {
+      "hero_id": "jawhead",
+      "name": "The Nutcracker",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "jawhead",
+      "name": "Samurai Mech",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "jawhead",
+      "name": "Candy Bear",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "jawhead",
+      "name": "Cyber Ranger",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "jawhead",
+      "name": "Victory Loader",
+      "description": "Common"
+    },
+    {
+      "hero_id": "jawhead",
+      "name": "Proto Guardian",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "angela",
+      "name": "Bunnylove",
+      "description": "Default"
+    },
+    {
+      "hero_id": "angela",
+      "name": "Dove & Love",
+      "description": "Common"
+    },
+    {
+      "hero_id": "angela",
+      "name": "Shanghai Maiden",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "angela",
+      "name": "V.E.N.O.M. Vespid",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "angela",
+      "name": "Scream Doll",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "angela",
+      "name": "Summer Vibes",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "angela",
+      "name": "Floral Elf",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "angela",
+      "name": "Heartstring",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "angela",
+      "name": "Cyber Cherubin",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "angela",
+      "name": "Avatar of Time",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "angela",
+      "name": "Strings of Fate",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "angela",
+      "name": "Wind-up Courier",
+      "description": "Special"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "Holy Blade",
+      "description": "Default"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "Moonlight Sonata",
+      "description": "Common"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "Hairstylist",
+      "description": "Common"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "Cyber Ops",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "Dangerous Liaison",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "V.E.N.O.M. Emperor Scorpion",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "K'",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "Cosmic Gleam",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "Night Owl",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "Soul Revelation",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "Dimension Walker",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "Dragon of Gilded Flame",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "Desert Spider",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "gusion",
+      "name": "Minato Namikaze",
+      "description": "Naruto"
+    },
+    {
+      "hero_id": "valir",
+      "name": "Son of Flames",
+      "description": "Default"
+    },
+    {
+      "hero_id": "valir",
+      "name": "Pale Flame",
+      "description": "Common"
+    },
+    {
+      "hero_id": "valir",
+      "name": "Shikigami Summoner",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "valir",
+      "name": "Dictator",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "valir",
+      "name": "Draconic Flame",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "valir",
+      "name": "Demonlord",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "valir",
+      "name": "Infernal Blaze",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "valir",
+      "name": "Phoenix Ikki",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "valir",
+      "name": "Leo Ikki",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "valir",
+      "name": "Arcane Seeker",
+      "description": "Common"
+    },
+    {
+      "hero_id": "valir",
+      "name": "Kyo Kusanagi",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "valir",
+      "name": "Ember Gaze",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "martis",
+      "name": "Asura King",
+      "description": "Default"
+    },
+    {
+      "hero_id": "martis",
+      "name": "Tyrant",
+      "description": "Common"
+    },
+    {
+      "hero_id": "martis",
+      "name": "Searing Maw",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "martis",
+      "name": "God of War",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "martis",
+      "name": "Capricorn",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "martis",
+      "name": "Deathrock",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "martis",
+      "name": "Levi",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "martis",
+      "name": "Darkwater Terror",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "martis",
+      "name": "Warlord King",
+      "description": "Common"
+    },
+    {
+      "hero_id": "martis",
+      "name": "Wild Renegade",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "uranus",
+      "name": "Aethereal Defender",
+      "description": "Default"
+    },
+    {
+      "hero_id": "uranus",
+      "name": "Ancient Soul",
+      "description": "Common"
+    },
+    {
+      "hero_id": "uranus",
+      "name": "Mech Protector",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "uranus",
+      "name": "Video-Game Dominator",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "uranus",
+      "name": "Pinball Machine",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "uranus",
+      "name": "Celestial Bastion",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "uranus",
+      "name": "Earthen Relic",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "Scarlet Flower",
+      "description": "Default"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "Resplendent Iris",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "Viper",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "V.E.N.O.M. Nephila",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "Fiery Moth",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "Rakshesha",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "Field Op",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "Riverland Phoenix",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "Moonlit Ninja",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "Vessel of Rage",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "Chic Glamour",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "Neonscape Icon",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "hanabi",
+      "name": "Twin Crescent",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "change",
+      "name": "Moon Palace Immortal",
+      "description": "Default"
+    },
+    {
+      "hero_id": "change",
+      "name": "Moonstruck",
+      "description": "Common"
+    },
+    {
+      "hero_id": "change",
+      "name": "Crimson Moon",
+      "description": "Common"
+    },
+    {
+      "hero_id": "change",
+      "name": "Floral Elfo",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "change",
+      "name": "Lunar Magic",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "change",
+      "name": "Strawberry Parfait",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "change",
+      "name": "Vine Cradle",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "change",
+      "name": "Moon Artist",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "change",
+      "name": "New Moon",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "change",
+      "name": "Tech Tensai",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "change",
+      "name": "Moonglow Troupe",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "change",
+      "name": "Golden Osmanthus",
+      "description": "Common"
+    },
+    {
+      "hero_id": "kaja",
+      "name": "Nazar King",
+      "description": "Default"
+    },
+    {
+      "hero_id": "kaja",
+      "name": "Commandment",
+      "description": "Common"
+    },
+    {
+      "hero_id": "kaja",
+      "name": "Kaminari",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "kaja",
+      "name": "Horror Whiplash ",
+      "description": "Common"
+    },
+    {
+      "hero_id": "kaja",
+      "name": "Skyblocker",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "kaja",
+      "name": "Crow Magician",
+      "description": "Common"
+    },
+    {
+      "hero_id": "kaja",
+      "name": "Inferno Taskmaster",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "selena",
+      "name": "Abyssal Witch",
+      "description": "Default"
+    },
+    {
+      "hero_id": "selena",
+      "name": "Wasp Queen",
+      "description": "Common"
+    },
+    {
+      "hero_id": "selena",
+      "name": "Virus",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "selena",
+      "name": "Gemini - Shadow",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "selena",
+      "name": "Double Identity",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "selena",
+      "name": "Thunder Flash",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "selena",
+      "name": "Gothic Curse",
+      "description": "Common"
+    },
+    {
+      "hero_id": "selena",
+      "name": "S.T.U.N. Selena",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "selena",
+      "name": "Lady Vengeance",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "selena",
+      "name": "Hannya's Vengeance",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "selena",
+      "name": "Curse of Cinder",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "selena",
+      "name": "Silverbolt Raiko",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "aldous",
+      "name": "Soul Contractor",
+      "description": "Default"
+    },
+    {
+      "hero_id": "aldous",
+      "name": "Red Mantle",
+      "description": "Common"
+    },
+    {
+      "hero_id": "aldous",
+      "name": "Death",
+      "description": "Common"
+    },
+    {
+      "hero_id": "aldous",
+      "name": "The Insentient",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "aldous",
+      "name": "King of Supremacy",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "aldous",
+      "name": "Blazing Force",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "aldous",
+      "name": "Realm Watcher",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "aldous",
+      "name": "Starscream",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "aldous",
+      "name": "Mistbender Aldous",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "aldous",
+      "name": "Fathom Terror",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "aldous",
+      "name": "Oni Kabuto",
+      "description": "Annual StarLight"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Master Thief",
+      "description": "Default"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Golden Bullet",
+      "description": "Common"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Plunderous Pirate",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Mecha Dragon",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Summer Chill",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Christmas Carnival",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Earth's Mightiest",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Blazing Trace",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Bad Bro",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Heart Aflame",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Challenger's Spark",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Cosmic Blaze",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "claude",
+      "name": "Quantic Catalyst",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "vale",
+      "name": "Windtalker",
+      "description": "Default"
+    },
+    {
+      "hero_id": "vale",
+      "name": "Cerulean Winds",
+      "description": "Common"
+    },
+    {
+      "hero_id": "vale",
+      "name": "Blizzard Storm",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "vale",
+      "name": "Kannagi",
+      "description": "Common"
+    },
+    {
+      "hero_id": "vale",
+      "name": "Soaring Devata",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "vale",
+      "name": "Supernal Tempest",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "vale",
+      "name": "Keeper of the Winds",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "vale",
+      "name": "Concerto of Light",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "vale",
+      "name": "Gaara",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "vale",
+      "name": "Windborne Waltz",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "leomord",
+      "name": "Sworn Sword",
+      "description": "Default"
+    },
+    {
+      "hero_id": "leomord",
+      "name": "Hell Knight",
+      "description": "Common"
+    },
+    {
+      "hero_id": "leomord",
+      "name": "Frostborn Paladin",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "leomord",
+      "name": "Triumph - Eagle",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "leomord",
+      "name": "Inferno Soul",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "leomord",
+      "name": "Jack-o'-lantern",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "leomord",
+      "name": "Shadow Knight",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "leomord",
+      "name": "Diavel V4 Rider",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "leomord",
+      "name": "Nightmare Count",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "leomord",
+      "name": "Auspicious Blaze",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "lunox",
+      "name": "Twilight Goddess",
+      "description": "Default"
+    },
+    {
+      "hero_id": "lunox",
+      "name": "Bloody Mary",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lunox",
+      "name": "Cosmic Harmony",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lunox",
+      "name": "Ash Blossom",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lunox",
+      "name": "Libra",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "lunox",
+      "name": "Butterfly Seraphim",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "lunox",
+      "name": "Eyes of Eternity",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "lunox",
+      "name": "Dawn Revelation",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "lunox",
+      "name": "Divine Goddess",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "lunox",
+      "name": "Nature's Harmony",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lunox",
+      "name": "Quantum Polarity",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lunox",
+      "name": "Radiant Glow",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "hanzo",
+      "name": "Akuma Ninja",
+      "description": "Default"
+    },
+    {
+      "hero_id": "hanzo",
+      "name": "The Pale Phantom",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hanzo",
+      "name": "Undead King",
+      "description": "Common"
+    },
+    {
+      "hero_id": "hanzo",
+      "name": "Insidious Tutor",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "hanzo",
+      "name": "Soulfire Netherlord",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "hanzo",
+      "name": "Fangs of Slaughter",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "belerick",
+      "name": "Guard of Nature",
+      "description": "Default"
+    },
+    {
+      "hero_id": "belerick",
+      "name": "Tiger's Claw",
+      "description": "Common"
+    },
+    {
+      "hero_id": "belerick",
+      "name": "Torch Guardian",
+      "description": "Common"
+    },
+    {
+      "hero_id": "belerick",
+      "name": "The Deep One",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "belerick",
+      "name": "Emerald Guardian",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "belerick",
+      "name": "Arbiter of Stars",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "belerick",
+      "name": "Smouldering Fortress",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "kimmy",
+      "name": "Hoverjet Outrider",
+      "description": "Default"
+    },
+    {
+      "hero_id": "kimmy",
+      "name": "Steam Researcher",
+      "description": "Common"
+    },
+    {
+      "hero_id": "kimmy",
+      "name": "Bio Frontier",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "kimmy",
+      "name": "Astrocat",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "kimmy",
+      "name": "Charge Leader",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "kimmy",
+      "name": "Frost Wing",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "kimmy",
+      "name": "First Order Jet Trooper",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "kimmy",
+      "name": "Rising Nova",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "kimmy",
+      "name": "High Seas Cadet",
+      "description": "Common"
+    },
+    {
+      "hero_id": "kimmy",
+      "name": "Starbound Sentry",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "thamuz",
+      "name": "Lord Lava",
+      "description": "Default"
+    },
+    {
+      "hero_id": "thamuz",
+      "name": "Lord of Wraith",
+      "description": "Common"
+    },
+    {
+      "hero_id": "thamuz",
+      "name": "Liquid Fire",
+      "description": "Common"
+    },
+    {
+      "hero_id": "thamuz",
+      "name": "Abyssal Reaper",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "thamuz",
+      "name": "General Kai",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "thamuz",
+      "name": "Sanctified Flame",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "thamuz",
+      "name": "The Annihilator",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "harith",
+      "name": "Time Traveler",
+      "description": "Default"
+    },
+    {
+      "hero_id": "harith",
+      "name": "Savannah Cat",
+      "description": "Common"
+    },
+    {
+      "hero_id": "harith",
+      "name": "Stardust",
+      "description": "Common"
+    },
+    {
+      "hero_id": "harith",
+      "name": "Fashion Expert",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "harith",
+      "name": "Lightborn - Inspirer",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "harith",
+      "name": "EVOS Legends",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "harith",
+      "name": "Psychic",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "harith",
+      "name": "Christmas Carnival",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "harith",
+      "name": "Killua",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "harith",
+      "name": "Rebel Emberfang",
+      "description": "HUNTER×HUNTER"
+    },
+    {
+      "hero_id": "minsitthar",
+      "name": "Courageous Warrior",
+      "description": "Default"
+    },
+    {
+      "hero_id": "minsitthar",
+      "name": "King of War",
+      "description": "Common"
+    },
+    {
+      "hero_id": "minsitthar",
+      "name": "Gilded King",
+      "description": "Common"
+    },
+    {
+      "hero_id": "minsitthar",
+      "name": "Tidal Spear",
+      "description": "Special"
+    },
+    {
+      "hero_id": "minsitthar",
+      "name": "Crimson Lion",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "minsitthar",
+      "name": "Sol Invictus",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "minsitthar",
+      "name": "Symbol of Valor",
+      "description": "Common"
+    },
+    {
+      "hero_id": "minsitthar",
+      "name": "Golden Marshal",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "kadita",
+      "name": "Ocean Goddess",
+      "description": "Default"
+    },
+    {
+      "hero_id": "kadita",
+      "name": "Atlantean Princess",
+      "description": "Common"
+    },
+    {
+      "hero_id": "kadita",
+      "name": "White Robin",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "kadita",
+      "name": "Anthem of Tides",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "kadita",
+      "name": "Hydromancer",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "kadita",
+      "name": "Heart of the Sea",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "kadita",
+      "name": "Maiden of the Tide",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "faramis",
+      "name": "Soul Binder",
+      "description": "Default"
+    },
+    {
+      "hero_id": "faramis",
+      "name": "Dark Necro",
+      "description": "Common"
+    },
+    {
+      "hero_id": "faramis",
+      "name": "Royal Magus",
+      "description": "Common"
+    },
+    {
+      "hero_id": "faramis",
+      "name": "Summer Sparks",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "faramis",
+      "name": "Infernal Magister",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "faramis",
+      "name": "Enigmatic Wayfarer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "faramis",
+      "name": "Starseer Bishop",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "badang",
+      "name": "Tribal Warrior",
+      "description": "Default"
+    },
+    {
+      "hero_id": "badang",
+      "name": "Ironfists",
+      "description": "Common"
+    },
+    {
+      "hero_id": "badang",
+      "name": "Susanoo",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "badang",
+      "name": "Leo",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "badang",
+      "name": "Steel Arms",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "badang",
+      "name": "Fist of Zen",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "badang",
+      "name": "Pegasus Seiya",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "badang",
+      "name": "Sagittarius Seiya",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "badang",
+      "name": "Quantum Commando",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "khufra",
+      "name": "Desert Tyrant",
+      "description": "Default"
+    },
+    {
+      "hero_id": "khufra",
+      "name": "Desert Owl",
+      "description": "Common"
+    },
+    {
+      "hero_id": "khufra",
+      "name": "Apophis",
+      "description": "Common"
+    },
+    {
+      "hero_id": "khufra",
+      "name": "Gentleman Thief",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "khufra",
+      "name": "Volcanic Overlord",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "khufra",
+      "name": "Dreadful Clown",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "khufra",
+      "name": "Iron Hook",
+      "description": "Common"
+    },
+    {
+      "hero_id": "khufra",
+      "name": "Cursed Scroll",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "khufra",
+      "name": "Count of Curses",
+      "description": "S9"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Death Chanter",
+      "description": "Default"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Bardic Whisper",
+      "description": "Common"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Doomsday Terminator",
+      "description": "Common"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Biosoldier",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Lightborn - Overrider",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Agent Z",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Starfall Knight",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Megatron",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Hellbringer",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Exorcist Granger",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Alluring Enigma",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Thunder Ascendant",
+      "description": "M2"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Cosmic Finality",
+      "description": "PRIME"
+    },
+    {
+      "hero_id": "granger",
+      "name": "Granger Elite Skin Flash Sale",
+      "description": "PRIME"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Ms. Violet",
+      "description": "Default"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Fleur de Bleau",
+      "description": "Common"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Athena Asamiya",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Lotus",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Amethyst Dance",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Lady Crane",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Sakura Wishes",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Summer Breeze",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Psion of Tomorrow",
+      "description": "Supreme"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Elegant Butterfly",
+      "description": "Common"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Electric Diva",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Daybreak Halo",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "guinevere",
+      "name": "Chun-Li (Outfit 2)",
+      "description": "Special 10th"
+    },
+    {
+      "hero_id": "esmeralda",
+      "name": "Astrologer",
+      "description": "Default"
+    },
+    {
+      "hero_id": "esmeralda",
+      "name": "Ruddy Dusk",
+      "description": "Common"
+    },
+    {
+      "hero_id": "esmeralda",
+      "name": "Poison Vine",
+      "description": "Common"
+    },
+    {
+      "hero_id": "esmeralda",
+      "name": "Lady Thief",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "esmeralda",
+      "name": "Cleopatra",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "esmeralda",
+      "name": "Blazing Shadow",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "esmeralda",
+      "name": "The Foreseer",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "esmeralda",
+      "name": "Light Envoy",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "esmeralda",
+      "name": "Astral Muse",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "esmeralda",
+      "name": "Petal's Razor",
+      "description": "Special"
+    },
+    {
+      "hero_id": "terizla",
+      "name": "Executioner",
+      "description": "Default"
+    },
+    {
+      "hero_id": "terizla",
+      "name": "Abyss Guard",
+      "description": "Common"
+    },
+    {
+      "hero_id": "terizla",
+      "name": "Flare",
+      "description": "Common"
+    },
+    {
+      "hero_id": "terizla",
+      "name": "Hammer Giant",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "terizla",
+      "name": "Rustwreck",
+      "description": "Common"
+    },
+    {
+      "hero_id": "terizla",
+      "name": "Flames of Judgment",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "terizla",
+      "name": "Soulblight Tyrant",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "xborg",
+      "name": "Firaga Armor",
+      "description": "Default"
+    },
+    {
+      "hero_id": "xborg",
+      "name": "Blue Storm",
+      "description": "Common"
+    },
+    {
+      "hero_id": "xborg",
+      "name": "Moto Drifter",
+      "description": "Common"
+    },
+    {
+      "hero_id": "xborg",
+      "name": "Graffiti Fashion",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "xborg",
+      "name": "Tesla Maniac",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "xborg",
+      "name": "Bumblebee",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "xborg",
+      "name": "Pecados Rioter",
+      "description": "Common"
+    },
+    {
+      "hero_id": "xborg",
+      "name": "Invoker's Flame",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "ling",
+      "name": "Cyan Finch",
+      "description": "Default"
+    },
+    {
+      "hero_id": "ling",
+      "name": "Fiery Dance",
+      "description": "Common"
+    },
+    {
+      "hero_id": "ling",
+      "name": "Street Punk",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "ling",
+      "name": "Night Shade",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "ling",
+      "name": "Cosmo Guard",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "ling",
+      "name": "Serene Plume",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "ling",
+      "name": "M-World Ling",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "ling",
+      "name": "Lord Shen",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "ling",
+      "name": "Neobeast Ling",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "ling",
+      "name": "Phantom Current",
+      "description": "Neobeast"
+    },
+    {
+      "hero_id": "dyrroth",
+      "name": "Prince of the Abyss",
+      "description": "Default"
+    },
+    {
+      "hero_id": "dyrroth",
+      "name": "Scalebore",
+      "description": "Common"
+    },
+    {
+      "hero_id": "dyrroth",
+      "name": "Orochi Chris",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "dyrroth",
+      "name": "Ruins Scavenger",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "dyrroth",
+      "name": "Prince of Light",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "dyrroth",
+      "name": "V.E.N.O.M. Cobra",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "dyrroth",
+      "name": "Naraka Flame",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "dyrroth",
+      "name": "Gon",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "dyrroth",
+      "name": "Guile (Outfit 2)",
+      "description": "Special 10th"
+    },
+    {
+      "hero_id": "lylia",
+      "name": "Little Witch",
+      "description": "Default"
+    },
+    {
+      "hero_id": "lylia",
+      "name": "School Idol",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lylia",
+      "name": "Star Student",
+      "description": "Common"
+    },
+    {
+      "hero_id": "lylia",
+      "name": "Future Star",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lylia",
+      "name": "Haunted Doll",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lylia",
+      "name": "Neobeast Lylia",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "lylia",
+      "name": "Magitech Arsenal",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "lylia",
+      "name": "Dragon Charmer",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "lylia",
+      "name": "Phantasmal Revelry",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "baxia",
+      "name": "Mystic Tortoise",
+      "description": "Default"
+    },
+    {
+      "hero_id": "baxia",
+      "name": "Wild Totem",
+      "description": "Common"
+    },
+    {
+      "hero_id": "baxia",
+      "name": "Badass Roller",
+      "description": "Common"
+    },
+    {
+      "hero_id": "baxia",
+      "name": "Ba-rista",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "baxia",
+      "name": "Black Tortoise",
+      "description": "Common"
+    },
+    {
+      "hero_id": "baxia",
+      "name": "Dauntless Shield",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "baxia",
+      "name": "Aegis of Honor",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "masha",
+      "name": "Wild-oats Fist",
+      "description": "Default"
+    },
+    {
+      "hero_id": "masha",
+      "name": "Winter Guard",
+      "description": "Common"
+    },
+    {
+      "hero_id": "masha",
+      "name": "Combat Maiden",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "masha",
+      "name": "Dragon Armor",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "masha",
+      "name": "Spirited Gauntlet",
+      "description": "Common"
+    },
+    {
+      "hero_id": "masha",
+      "name": "Rogue Talon",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "masha",
+      "name": "Mai Shiranui",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "wanwan",
+      "name": "Agile Tiger",
+      "description": "Default"
+    },
+    {
+      "hero_id": "wanwan",
+      "name": "Darting Star",
+      "description": "Common"
+    },
+    {
+      "hero_id": "wanwan",
+      "name": "Shoujo Commander",
+      "description": "Common"
+    },
+    {
+      "hero_id": "wanwan",
+      "name": "Teen Pop",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "wanwan",
+      "name": "Pixel Blast",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "wanwan",
+      "name": "E-girl",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "wanwan",
+      "name": "M-World Wanwan",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "wanwan",
+      "name": "Flying Swallow",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "wanwan",
+      "name": "Summer Splash",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "wanwan",
+      "name": "Ginkgo's Grace",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "silvanna",
+      "name": "Imperial Knightess",
+      "description": "Default"
+    },
+    {
+      "hero_id": "silvanna",
+      "name": "Hallowed Lance",
+      "description": "Common"
+    },
+    {
+      "hero_id": "silvanna",
+      "name": "Midnight Justice",
+      "description": "Common"
+    },
+    {
+      "hero_id": "silvanna",
+      "name": "Pure Heroine",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "silvanna",
+      "name": "Queen Frost",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "silvanna",
+      "name": "Future Cop",
+      "description": "Common"
+    },
+    {
+      "hero_id": "silvanna",
+      "name": "Verdant Lancer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "silvanna",
+      "name": "Alluring Mystique",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "silvanna",
+      "name": "Classroom Charm",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "silvanna",
+      "name": "Meowkin Warden",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "cecilion",
+      "name": "Embrace of Night",
+      "description": "Default"
+    },
+    {
+      "hero_id": "cecilion",
+      "name": "Wisteria Count",
+      "description": "Common"
+    },
+    {
+      "hero_id": "cecilion",
+      "name": "The Illusionist",
+      "description": "Common"
+    },
+    {
+      "hero_id": "cecilion",
+      "name": "Phantom Count",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "cecilion",
+      "name": "Stargazer",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "cecilion",
+      "name": "Crimson Wings",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "cecilion",
+      "name": "Hisoka",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "cecilion",
+      "name": "Vessel of Gluttony",
+      "description": "Soul Vessels"
+    },
+    {
+      "hero_id": "cecilion",
+      "name": "Plumed Sage",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "carmilla",
+      "name": "Shadow of Twilight",
+      "description": "Default"
+    },
+    {
+      "hero_id": "carmilla",
+      "name": "Wisteria Countess",
+      "description": "Common"
+    },
+    {
+      "hero_id": "carmilla",
+      "name": "Magician Girl",
+      "description": "Common"
+    },
+    {
+      "hero_id": "carmilla",
+      "name": "Phantom Countess",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "carmilla",
+      "name": "Astral Arcana",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "atlas",
+      "name": "Ocean Gladiator ",
+      "description": "Default"
+    },
+    {
+      "hero_id": "atlas",
+      "name": "Reactor Core",
+      "description": "Common"
+    },
+    {
+      "hero_id": "atlas",
+      "name": "Fuel Turbine",
+      "description": "Common"
+    },
+    {
+      "hero_id": "atlas",
+      "name": "Space Mech",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "atlas",
+      "name": "Rune Sentinel",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "atlas",
+      "name": "Mecha Infernus",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "atlas",
+      "name": "Sunken Curse",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "atlas",
+      "name": "Maelstrom Lurker",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "popolandkupa",
+      "name": "Icefield Companions",
+      "description": "Default"
+    },
+    {
+      "hero_id": "popolandkupa",
+      "name": "Hunting Pals",
+      "description": "Common"
+    },
+    {
+      "hero_id": "popolandkupa",
+      "name": "Tribal Howl",
+      "description": "Common"
+    },
+    {
+      "hero_id": "popolandkupa",
+      "name": "Trouble Makers",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "popolandkupa",
+      "name": "Soundwave & Ravage",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "popolandkupa",
+      "name": "Spirit of the Brush",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "popolandkupa",
+      "name": "Proto Hunter",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "popolandkupa",
+      "name": "Flamehide Thane",
+      "description": "S9"
+    },
+    {
+      "hero_id": "yuzhong",
+      "name": "Black Dragon",
+      "description": "Default"
+    },
+    {
+      "hero_id": "yuzhong",
+      "name": "Emerald Dragon",
+      "description": "Common"
+    },
+    {
+      "hero_id": "yuzhong",
+      "name": "Biohazard",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "yuzhong",
+      "name": "Blood Serpent",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "yuzhong",
+      "name": "Exorcist Yu Zhong",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "yuzhong",
+      "name": "Dragon of Umber Earth",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "yuzhong",
+      "name": "Dragon's Shade",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "yuzhong",
+      "name": "Cosmic Dragon",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "yuzhong",
+      "name": "Tidescale Sealord",
+      "description": "Atomic"
+    },
+    {
+      "hero_id": "luoyi",
+      "name": "Yin-yang Geomancer",
+      "description": "Default"
+    },
+    {
+      "hero_id": "luoyi",
+      "name": "Yin-yang Mage",
+      "description": "Common"
+    },
+    {
+      "hero_id": "luoyi",
+      "name": "Tenko",
+      "description": "Common"
+    },
+    {
+      "hero_id": "luoyi",
+      "name": "Dawning Fortune",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "luoyi",
+      "name": "Siren Priestess",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "luoyi",
+      "name": "Elysium Guardian",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "luoyi",
+      "name": "Oracle of Sol",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "luoyi",
+      "name": "Starborne Matron",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "luoyi",
+      "name": "Lady Dragon",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "benedetta",
+      "name": "Shadow Ranger",
+      "description": "Default"
+    },
+    {
+      "hero_id": "benedetta",
+      "name": "Honor Blade",
+      "description": "Common"
+    },
+    {
+      "hero_id": "benedetta",
+      "name": "Street Thrasher",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "benedetta",
+      "name": "Death Oath",
+      "description": "Exquisite"
+    },
+    {
+      "hero_id": "benedetta",
+      "name": "Moonblade",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "benedetta",
+      "name": "Panigale V4S Rider",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "benedetta",
+      "name": "Quantum Edge",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "benedetta",
+      "name": "Phantom Mirage",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "benedetta",
+      "name": "Vessel of Pride",
+      "description": "Soul Vessels"
+    },
+    {
+      "hero_id": "khaleed",
+      "name": "Desert Scimitar",
+      "description": "Default"
+    },
+    {
+      "hero_id": "khaleed",
+      "name": "Prince of Sand",
+      "description": "Common"
+    },
+    {
+      "hero_id": "khaleed",
+      "name": "Crescent Scimitar",
+      "description": "Common"
+    },
+    {
+      "hero_id": "khaleed",
+      "name": "Wave Strider",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "khaleed",
+      "name": "Desert Salamander",
+      "description": "Common"
+    },
+    {
+      "hero_id": "khaleed",
+      "name": "Lotus Warrior",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "barats",
+      "name": "Dino Rider",
+      "description": "Default"
+    },
+    {
+      "hero_id": "barats",
+      "name": "Armored Lizard",
+      "description": "Common"
+    },
+    {
+      "hero_id": "barats",
+      "name": "Toy Rex",
+      "description": "Common"
+    },
+    {
+      "hero_id": "barats",
+      "name": "Baratstein",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "barats",
+      "name": "War Chief",
+      "description": "Common"
+    },
+    {
+      "hero_id": "barats",
+      "name": "Sunken Predator",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "brody",
+      "name": "The Lone Star",
+      "description": "Default"
+    },
+    {
+      "hero_id": "brody",
+      "name": "Nameless Stray",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "brody",
+      "name": "S.T.U.N. Brody",
+      "description": "S.T.U.N."
+    },
+    {
+      "hero_id": "brody",
+      "name": "Lethal Fang",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "brody",
+      "name": "Ore-chemist",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "brody",
+      "name": "Quantum Grip",
+      "description": "MPL"
+    },
+    {
+      "hero_id": "brody",
+      "name": "APBren",
+      "description": "Champion"
+    },
+    {
+      "hero_id": "brody",
+      "name": "Neobeast Brody",
+      "description": "Neobeast 2"
+    },
+    {
+      "hero_id": "yve",
+      "name": "Astrowarden",
+      "description": "Default"
+    },
+    {
+      "hero_id": "yve",
+      "name": "Forest Hymn",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "yve",
+      "name": "Ruin Protectress",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "yve",
+      "name": "Flame Lotus",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "yve",
+      "name": "Witch of the Equinox",
+      "description": "Kishin Densetsu"
+    },
+    {
+      "hero_id": "mathilda",
+      "name": "Swift Plume",
+      "description": "Default"
+    },
+    {
+      "hero_id": "mathilda",
+      "name": "Unrestrained Delight",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "mathilda",
+      "name": "Floral Crown",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "mathilda",
+      "name": "Dream Groove",
+      "description": "MPL"
+    },
+    {
+      "hero_id": "mathilda",
+      "name": "Arcane Verdict",
+      "description": "Special"
+    },
+    {
+      "hero_id": "mathilda",
+      "name": "Dreambound Pixie",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "The Heavenly Fist",
+      "description": "Default"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "Death Blow",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "Manny Pacquiao",
+      "description": "Deluxe"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "Underground Boxer",
+      "description": "Special"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "Golden Fist",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "Fists of Light",
+      "description": "Special"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "Blazing Tiger",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "Terry Bogard",
+      "description": "KOF"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "Fist of Glory",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "Demontech Striker",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "Ryu (Outfit 2)",
+      "description": "Special 10th"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "Fulgent Punch",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "paquito",
+      "name": "Fist of Light",
+      "description": "Exceptional"
+    },
+    {
+      "hero_id": "gloo",
+      "name": "Swamp Spirits",
+      "description": "Default"
+    },
+    {
+      "hero_id": "gloo",
+      "name": "Verdant Enchanter",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "gloo",
+      "name": "Jellyman",
+      "description": "Special"
+    },
+    {
+      "hero_id": "gloo",
+      "name": "Patrick",
+      "description": "SpongeBob"
+    },
+    {
+      "hero_id": "gloo",
+      "name": "Abominable Snowgloo",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "beatrix",
+      "name": "Dawnbreak Soldier",
+      "description": "Default"
+    },
+    {
+      "hero_id": "beatrix",
+      "name": "X Factor",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "beatrix",
+      "name": "Blitz Attack",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "beatrix",
+      "name": "Space Agent",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "beatrix",
+      "name": "Light Chaser",
+      "description": "M2"
+    },
+    {
+      "hero_id": "beatrix",
+      "name": "Stellar Brilliance",
+      "description": "PRIME"
+    },
+    {
+      "hero_id": "beatrix",
+      "name": "Vibrant Fiesta",
+      "description": "Special"
+    },
+    {
+      "hero_id": "beatrix",
+      "name": "Not Available",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "beatrix",
+      "name": "Scarlet Elegy",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "beatrix",
+      "name": "Sky Force Maverick",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "beatrix",
+      "name": "Stellar Briliance",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "phoveus",
+      "name": "Chains of Sin",
+      "description": "Default"
+    },
+    {
+      "hero_id": "phoveus",
+      "name": "Monolith Watcher",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "phoveus",
+      "name": "Calamity",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "phoveus",
+      "name": "Matrix Maverick",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "phoveus",
+      "name": "Exorcist Phoveus",
+      "description": "The Exorcists"
+    },
+    {
+      "hero_id": "phoveus",
+      "name": "New Phoveus Collector Skin",
+      "description": "The Exorcists"
+    },
+    {
+      "hero_id": "natan",
+      "name": "Spacetime Walker",
+      "description": "Default"
+    },
+    {
+      "hero_id": "natan",
+      "name": "Time Wielder",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "natan",
+      "name": "Chaos Hunter",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "natan",
+      "name": "Captain Chrono",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "natan",
+      "name": "Tidal Lord",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "natan",
+      "name": "Temporal Vortex",
+      "description": "Special"
+    },
+    {
+      "hero_id": "natan",
+      "name": "Archon of Knowledge",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "natan",
+      "name": "Sanguine Steward",
+      "description": "Covenant"
+    },
+    {
+      "hero_id": "natan",
+      "name": "Tempus Admiral",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "aulus",
+      "name": "Warrior of Ferocity",
+      "description": "Default"
+    },
+    {
+      "hero_id": "aulus",
+      "name": "Berserker",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "aulus",
+      "name": "Barren Pioneer",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "aulus",
+      "name": "War Lion",
+      "description": "Special"
+    },
+    {
+      "hero_id": "aulus",
+      "name": "Ironmane Reaver",
+      "description": "S9"
+    },
+    {
+      "hero_id": "aulus",
+      "name": "Starwake Corsair",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "aamon",
+      "name": "Duke of Shards",
+      "description": "Default"
+    },
+    {
+      "hero_id": "aamon",
+      "name": "Night's Edge",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "aamon",
+      "name": "Noble Crest",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "aamon",
+      "name": "Cyber Assassin",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "aamon",
+      "name": "Vessel of Deceit",
+      "description": "Soul Vessels"
+    },
+    {
+      "hero_id": "aamon",
+      "name": "Falcon of Light",
+      "description": "Special"
+    },
+    {
+      "hero_id": "aamon",
+      "name": "Soul Reaver",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "aamon",
+      "name": "Nights Edge",
+      "description": "Common"
+    },
+    {
+      "hero_id": "valentina",
+      "name": "Prophetess of the Night",
+      "description": "Default"
+    },
+    {
+      "hero_id": "valentina",
+      "name": "Twilight Charmer",
+      "description": "Common"
+    },
+    {
+      "hero_id": "valentina",
+      "name": "Archmagister",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "valentina",
+      "name": "Cyber Agent",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "valentina",
+      "name": "Celestial Judicator",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "valentina",
+      "name": "Dark Nexus",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "valentina",
+      "name": "Grand Gala",
+      "description": "S9"
+    },
+    {
+      "hero_id": "valentina",
+      "name": "Jewel of Envy",
+      "description": "Mythic 2024"
+    },
+    {
+      "hero_id": "edith",
+      "name": "Ancient Guard",
+      "description": "Default"
+    },
+    {
+      "hero_id": "edith",
+      "name": "Celestial Safeguard",
+      "description": "Common"
+    },
+    {
+      "hero_id": "edith",
+      "name": "Ancient Warden",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "edith",
+      "name": "Red Bastion",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "edith",
+      "name": "Beyond the Clouds Edith",
+      "description": "Clouds"
+    },
+    {
+      "hero_id": "edith",
+      "name": "Prismatic Sentinel",
+      "description": "MPL"
+    },
+    {
+      "hero_id": "edith",
+      "name": "Skyward Anthem",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "edith",
+      "name": "Verdant Knight",
+      "description": "SpongeBob"
+    },
+    {
+      "hero_id": "floryn",
+      "name": "The Budding Hope",
+      "description": "Default"
+    },
+    {
+      "hero_id": "floryn",
+      "name": "Springtide",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "floryn",
+      "name": "Fluffy Dream",
+      "description": "Sanrio"
+    },
+    {
+      "hero_id": "floryn",
+      "name": "Paw Power",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "floryn",
+      "name": "Yatai Waitress",
+      "description": "Summer"
+    },
+    {
+      "hero_id": "floryn",
+      "name": "Melody of Light",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "floryn",
+      "name": "Herald of Autumn",
+      "description": "SEASONS"
+    },
+    {
+      "hero_id": "yin",
+      "name": "Martial Genius",
+      "description": "Default"
+    },
+    {
+      "hero_id": "yin",
+      "name": "Fists of Valor",
+      "description": "Common"
+    },
+    {
+      "hero_id": "yin",
+      "name": "M-World Yin",
+      "description": "M-World"
+    },
+    {
+      "hero_id": "yin",
+      "name": "Yuji Itadori",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "yin",
+      "name": "Eternal Guardian",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "yin",
+      "name": "Eren",
+      "description": "Attack on Titan"
+    },
+    {
+      "hero_id": "yin",
+      "name": "Dauntless Battlelord",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "melissa",
+      "name": "Cursed Needle",
+      "description": "Default"
+    },
+    {
+      "hero_id": "melissa",
+      "name": "Twinge Weaver",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "melissa",
+      "name": "Nobara Kugisaki",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "melissa",
+      "name": "Nightwalker",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "melissa",
+      "name": "SPARKLE Melissa",
+      "description": "Sparkle"
+    },
+    {
+      "hero_id": "melissa",
+      "name": "Umbra Bloom",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "xavier",
+      "name": "Defier of Light",
+      "description": "Default"
+    },
+    {
+      "hero_id": "xavier",
+      "name": "Verdict of Light",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "xavier",
+      "name": "Satoru Gojo",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "xavier",
+      "name": "Hardlight Artificer",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "xavier",
+      "name": "Beyond the Clouds Xavier",
+      "description": "Clouds"
+    },
+    {
+      "hero_id": "xavier",
+      "name": "Sunborn Monarch",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "julian",
+      "name": "Scarlet Raven",
+      "description": "Default"
+    },
+    {
+      "hero_id": "julian",
+      "name": "Silent Edge",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "julian",
+      "name": "Megumi Fushiguro",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "julian",
+      "name": "Thunder Warden",
+      "description": "Special"
+    },
+    {
+      "hero_id": "julian",
+      "name": "Meowkin Tracker",
+      "description": "Mystic Meow"
+    },
+    {
+      "hero_id": "julian",
+      "name": "Kurapika",
+      "description": "HUNTER×HUNTER"
+    },
+    {
+      "hero_id": "julian",
+      "name": "Itachi Uchiha",
+      "description": "Naruto"
+    },
+    {
+      "hero_id": "fredrinn",
+      "name": "Rogue Appraiser",
+      "description": "Default"
+    },
+    {
+      "hero_id": "fredrinn",
+      "name": "Regal Renegade",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "fredrinn",
+      "name": "Jewel Connoisseur",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "fredrinn",
+      "name": "Neobeast Fredrinn",
+      "description": "Neobeast"
+    },
+    {
+      "hero_id": "fredrinn",
+      "name": "SPARKLE Fredrinn",
+      "description": "Sparkle"
+    },
+    {
+      "hero_id": "fredrinn",
+      "name": "Royal Marshal",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "joy",
+      "name": "Flash of Miracle",
+      "description": "Default"
+    },
+    {
+      "hero_id": "joy",
+      "name": "Feline Ranger",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "joy",
+      "name": "Royal Protector",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "joy",
+      "name": "Exostar Scout",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "joy",
+      "name": "ONIC PH",
+      "description": "Champion"
+    },
+    {
+      "hero_id": "joy",
+      "name": "Badlands Scrapper",
+      "description": "Special"
+    },
+    {
+      "hero_id": "novaria",
+      "name": "Star Rebel",
+      "description": "Default"
+    },
+    {
+      "hero_id": "novaria",
+      "name": "Void Star",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "novaria",
+      "name": "Sugar Glaze",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "novaria",
+      "name": "Dragonsworn",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "novaria",
+      "name": "Lunar Scion",
+      "description": "Special"
+    },
+    {
+      "hero_id": "novaria",
+      "name": "Dark Star",
+      "description": "Common"
+    },
+    {
+      "hero_id": "arlott",
+      "name": "Lone Lancer",
+      "description": "Default"
+    },
+    {
+      "hero_id": "arlott",
+      "name": "Wandering Spear",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "arlott",
+      "name": "Fury of the Deep",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "arlott",
+      "name": "Aeon of Twilight",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "arlott",
+      "name": "Nephilim Vindicator",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "ixia",
+      "name": "Arclight Outlaw",
+      "description": "Default"
+    },
+    {
+      "hero_id": "ixia",
+      "name": "Shifting Sand",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "ixia",
+      "name": "Dynamic Streak",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "ixia",
+      "name": "Invoker's Command",
+      "description": "Metro Zero"
+    },
+    {
+      "hero_id": "ixia",
+      "name": "Invokers Command",
+      "description": "Grand"
+    },
+    {
+      "hero_id": "nolan",
+      "name": "Cosmic Wayfinder",
+      "description": "Default"
+    },
+    {
+      "hero_id": "nolan",
+      "name": "Voidwalker",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "nolan",
+      "name": "Fashion Mogul",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "nolan",
+      "name": "The Navigator",
+      "description": "Nexus Sea"
+    },
+    {
+      "hero_id": "nolan",
+      "name": "Spectral Strider",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "cici",
+      "name": "Buoyant Performer",
+      "description": "Default"
+    },
+    {
+      "hero_id": "cici",
+      "name": "Whimsical Carnival",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "cici",
+      "name": "Circus Reverie",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "cici",
+      "name": "P.ACE Cici",
+      "description": "P.ACE"
+    },
+    {
+      "hero_id": "chip",
+      "name": "Phase Technician",
+      "description": "Default"
+    },
+    {
+      "hero_id": "chip",
+      "name": "Nexus Engineer",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "chip",
+      "name": "Badlands Hiatus",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "chip",
+      "name": "Player One",
+      "description": "S9"
+    },
+    {
+      "hero_id": "zhuxin",
+      "name": "Beacon of Spirits",
+      "description": "Default"
+    },
+    {
+      "hero_id": "zhuxin",
+      "name": "Ethereal Serenity",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "zhuxin",
+      "name": "Emberwisp Mystic",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "zhuxin",
+      "name": "Time-Lost Cranes",
+      "description": "Collector"
+    },
+    {
+      "hero_id": "zhuxin",
+      "name": "P.ACE Zhuxin",
+      "description": "P.ACE"
+    },
+    {
+      "hero_id": "suyou",
+      "name": "Mask of the Immortal",
+      "description": "Default"
+    },
+    {
+      "hero_id": "suyou",
+      "name": "Venerated Vigilance",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "suyou",
+      "name": "Sasuke Uchiha",
+      "description": "Naruto"
+    },
+    {
+      "hero_id": "suyou",
+      "name": "Project Immortal",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "suyou",
+      "name": "Frostblade Duelist",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "lukas",
+      "name": "Beast of Light",
+      "description": "Default"
+    },
+    {
+      "hero_id": "lukas",
+      "name": "Ardent Roar",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "lukas",
+      "name": "Naruto Uzumaki",
+      "description": "Naruto"
+    },
+    {
+      "hero_id": "kalea",
+      "name": "Surging Wave",
+      "description": "Default"
+    },
+    {
+      "hero_id": "kalea",
+      "name": "Shimmering Waves",
+      "description": "Common"
+    },
+    {
+      "hero_id": "kalea",
+      "name": "Sakura Haruno",
+      "description": "Naruto"
+    },
+    {
+      "hero_id": "kalea",
+      "name": "Tideborn Sailor",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "zetian",
+      "name": "Celestial Empress",
+      "description": "Default"
+    },
+    {
+      "hero_id": "zetian",
+      "name": "Heavenly Splendor",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "zetian",
+      "name": "Timeless Jade",
+      "description": "Epic"
+    },
+    {
+      "hero_id": "zetian",
+      "name": "Sunset Luminance",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "zetian",
+      "name": "Elysian Luminance",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "obsidia",
+      "name": "Sovereign of Dark's End",
+      "description": "Default"
+    },
+    {
+      "hero_id": "obsidia",
+      "name": "Undying Remnants",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "obsidia",
+      "name": "Magitech Wraith",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "obsidia",
+      "name": "Imperatrix Arashi",
+      "description": "The Aspirants"
+    },
+    {
+      "hero_id": "obsidia",
+      "name": "Sovereign of Darks End",
+      "description": "Elite"
+    },
+    {
+      "hero_id": "sora",
+      "name": "Shifting Cloud",
+      "description": "Default"
+    },
+    {
+      "hero_id": "sora",
+      "name": "Azure Cloud",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "marcel",
+      "name": "Soul Photographer",
+      "description": "Default"
+    },
+    {
+      "hero_id": "marcel",
+      "name": "Split Shadows",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "marcel",
+      "name": "Marcel's New StarLight Skin",
+      "description": "StarLight"
+    },
+    {
+      "hero_id": "hirara",
+      "name": "Fallen Scarlet",
+      "description": "Default"
+    },
+    {
+      "hero_id": "hirara",
+      "name": "Gilded Embers",
+      "description": "Basic"
+    },
+    {
+      "hero_id": "dori",
+      "name": "Dori",
+      "description": "Default"
+    }
+  ]
+}
 
