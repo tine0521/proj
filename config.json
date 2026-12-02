@@ -1,1 +1,11 @@
+{
+  "schema_version": 1,
+  "hero_skins": true,
+  "recall_effects": true,
+  "battle_emotes": true,
+  "radiant_kit": true,
+  "custom_emotes": true,
+  "audio_fx": true,
+  "hero_statistics": true
+}
 
