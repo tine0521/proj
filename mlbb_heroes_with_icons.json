@@ -1,1 +1,676 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "miya",
+      "name": "Miya",
+      "role": "Marksman"
+    },
+    {
+      "id": "balmond",
+      "name": "Balmond",
+      "role": "Fighter"
+    },
+    {
+      "id": "saber",
+      "name": "Saber",
+      "role": "Assassin"
+    },
+    {
+      "id": "alice",
+      "name": "Alice",
+      "role": "Tank"
+    },
+    {
+      "id": "nana",
+      "name": "Nana",
+      "role": "Mage"
+    },
+    {
+      "id": "tigreal",
+      "name": "Tigreal",
+      "role": "Tank"
+    },
+    {
+      "id": "alucard",
+      "name": "Alucard",
+      "role": "Fighter"
+    },
+    {
+      "id": "karina",
+      "name": "Karina",
+      "role": "Assassin"
+    },
+    {
+      "id": "akai",
+      "name": "Akai",
+      "role": "Tank"
+    },
+    {
+      "id": "franco",
+      "name": "Franco",
+      "role": "Tank"
+    },
+    {
+      "id": "bane",
+      "name": "Bane",
+      "role": "Fighter"
+    },
+    {
+      "id": "bruno",
+      "name": "Bruno",
+      "role": "Marksman"
+    },
+    {
+      "id": "clint",
+      "name": "Clint",
+      "role": "Marksman"
+    },
+    {
+      "id": "rafaela",
+      "name": "Rafaela",
+      "role": "Support"
+    },
+    {
+      "id": "eudora",
+      "name": "Eudora",
+      "role": "Mage"
+    },
+    {
+      "id": "zilong",
+      "name": "Zilong",
+      "role": "Fighter"
+    },
+    {
+      "id": "fanny",
+      "name": "Fanny",
+      "role": "Assassin"
+    },
+    {
+      "id": "layla",
+      "name": "Layla",
+      "role": "Marksman"
+    },
+    {
+      "id": "minotaur",
+      "name": "Minotaur",
+      "role": "Tank"
+    },
+    {
+      "id": "lolita",
+      "name": "Lolita",
+      "role": "Support"
+    },
+    {
+      "id": "hayabusa",
+      "name": "Hayabusa",
+      "role": "Assassin"
+    },
+    {
+      "id": "freya",
+      "name": "Freya",
+      "role": "Fighter"
+    },
+    {
+      "id": "gord",
+      "name": "Gord",
+      "role": "Mage"
+    },
+    {
+      "id": "natalia",
+      "name": "Natalia",
+      "role": "Assassin"
+    },
+    {
+      "id": "kagura",
+      "name": "Kagura",
+      "role": "Mage"
+    },
+    {
+      "id": "chou",
+      "name": "Chou",
+      "role": "Fighter"
+    },
+    {
+      "id": "sun",
+      "name": "Sun",
+      "role": "Fighter"
+    },
+    {
+      "id": "alpha",
+      "name": "Alpha",
+      "role": "Fighter"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "role": "Fighter"
+    },
+    {
+      "id": "yisunshin",
+      "name": "Yi Sun-shin",
+      "role": "Assassin"
+    },
+    {
+      "id": "moskov",
+      "name": "Moskov",
+      "role": "Marksman"
+    },
+    {
+      "id": "johnson",
+      "name": "Johnson",
+      "role": "Tank"
+    },
+    {
+      "id": "cyclops",
+      "name": "Cyclops",
+      "role": "Mage"
+    },
+    {
+      "id": "estes",
+      "name": "Estes",
+      "role": "Support"
+    },
+    {
+      "id": "hilda",
+      "name": "Hilda",
+      "role": "Fighter"
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "role": "Mage"
+    },
+    {
+      "id": "lapulapu",
+      "name": "Lapu-Lapu",
+      "role": "Fighter"
+    },
+    {
+      "id": "vexana",
+      "name": "Vexana",
+      "role": "Mage"
+    },
+    {
+      "id": "roger",
+      "name": "Roger",
+      "role": "Fighter"
+    },
+    {
+      "id": "karrie",
+      "name": "Karrie",
+      "role": "Marksman"
+    },
+    {
+      "id": "gatotkaca",
+      "name": "Gatotkaca",
+      "role": "Tank"
+    },
+    {
+      "id": "harley",
+      "name": "Harley",
+      "role": "Assassin"
+    },
+    {
+      "id": "irithel",
+      "name": "Irithel",
+      "role": "Marksman"
+    },
+    {
+      "id": "grock",
+      "name": "Grock",
+      "role": "Tank"
+    },
+    {
+      "id": "argus",
+      "name": "Argus",
+      "role": "Fighter"
+    },
+    {
+      "id": "odette",
+      "name": "Odette",
+      "role": "Mage"
+    },
+    {
+      "id": "lancelot",
+      "name": "Lancelot",
+      "role": "Assassin"
+    },
+    {
+      "id": "diggie",
+      "name": "Diggie",
+      "role": "Support"
+    },
+    {
+      "id": "hylos",
+      "name": "Hylos",
+      "role": "Tank"
+    },
+    {
+      "id": "zhask",
+      "name": "Zhask",
+      "role": "Mage"
+    },
+    {
+      "id": "helcurt",
+      "name": "Helcurt",
+      "role": "Assassin"
+    },
+    {
+      "id": "pharsa",
+      "name": "Pharsa",
+      "role": "Mage"
+    },
+    {
+      "id": "lesley",
+      "name": "Lesley",
+      "role": "Marksman"
+    },
+    {
+      "id": "jawhead",
+      "name": "Jawhead",
+      "role": "Fighter"
+    },
+    {
+      "id": "angela",
+      "name": "Angela",
+      "role": "Support"
+    },
+    {
+      "id": "gusion",
+      "name": "Gusion",
+      "role": "Assassin"
+    },
+    {
+      "id": "valir",
+      "name": "Valir",
+      "role": "Mage"
+    },
+    {
+      "id": "martis",
+      "name": "Martis",
+      "role": "Fighter"
+    },
+    {
+      "id": "uranus",
+      "name": "Uranus",
+      "role": "Tank"
+    },
+    {
+      "id": "hanabi",
+      "name": "Hanabi",
+      "role": "Marksman"
+    },
+    {
+      "id": "change",
+      "name": "Chang'e",
+      "role": "Mage"
+    },
+    {
+      "id": "kaja",
+      "name": "Kaja",
+      "role": "Support"
+    },
+    {
+      "id": "selena",
+      "name": "Selena",
+      "role": "Assassin"
+    },
+    {
+      "id": "aldous",
+      "name": "Aldous",
+      "role": "Fighter"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "role": "Marksman"
+    },
+    {
+      "id": "vale",
+      "name": "Vale",
+      "role": "Mage"
+    },
+    {
+      "id": "leomord",
+      "name": "Leomord",
+      "role": "Fighter"
+    },
+    {
+      "id": "lunox",
+      "name": "Lunox",
+      "role": "Mage"
+    },
+    {
+      "id": "hanzo",
+      "name": "Hanzo",
+      "role": "Assassin"
+    },
+    {
+      "id": "belerick",
+      "name": "Belerick",
+      "role": "Tank"
+    },
+    {
+      "id": "kimmy",
+      "name": "Kimmy",
+      "role": "Marksman"
+    },
+    {
+      "id": "thamuz",
+      "name": "Thamuz",
+      "role": "Fighter"
+    },
+    {
+      "id": "harith",
+      "name": "Harith",
+      "role": "Mage"
+    },
+    {
+      "id": "minsitthar",
+      "name": "Minsitthar",
+      "role": "Fighter"
+    },
+    {
+      "id": "kadita",
+      "name": "Kadita",
+      "role": "Mage"
+    },
+    {
+      "id": "faramis",
+      "name": "Faramis",
+      "role": "Support"
+    },
+    {
+      "id": "badang",
+      "name": "Badang",
+      "role": "Fighter"
+    },
+    {
+      "id": "khufra",
+      "name": "Khufra",
+      "role": "Tank"
+    },
+    {
+      "id": "granger",
+      "name": "Granger",
+      "role": "Marksman"
+    },
+    {
+      "id": "guinevere",
+      "name": "Guinevere",
+      "role": "Fighter"
+    },
+    {
+      "id": "esmeralda",
+      "name": "Esmeralda",
+      "role": "Tank"
+    },
+    {
+      "id": "terizla",
+      "name": "Terizla",
+      "role": "Fighter"
+    },
+    {
+      "id": "xborg",
+      "name": "X.Borg",
+      "role": "Fighter"
+    },
+    {
+      "id": "ling",
+      "name": "Ling",
+      "role": "Assassin"
+    },
+    {
+      "id": "dyrroth",
+      "name": "Dyrroth",
+      "role": "Fighter"
+    },
+    {
+      "id": "lylia",
+      "name": "Lylia",
+      "role": "Mage"
+    },
+    {
+      "id": "baxia",
+      "name": "Baxia",
+      "role": "Tank"
+    },
+    {
+      "id": "masha",
+      "name": "Masha",
+      "role": "Fighter"
+    },
+    {
+      "id": "wanwan",
+      "name": "Wanwan",
+      "role": "Marksman"
+    },
+    {
+      "id": "silvanna",
+      "name": "Silvanna",
+      "role": "Fighter"
+    },
+    {
+      "id": "cecilion",
+      "name": "Cecilion",
+      "role": "Mage"
+    },
+    {
+      "id": "carmilla",
+      "name": "Carmilla",
+      "role": "Support"
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas",
+      "role": "Tank"
+    },
+    {
+      "id": "popolandkupa",
+      "name": "Popol and Kupa",
+      "role": "Marksman"
+    },
+    {
+      "id": "yuzhong",
+      "name": "Yu Zhong",
+      "role": "Fighter"
+    },
+    {
+      "id": "luoyi",
+      "name": "Luo Yi",
+      "role": "Mage"
+    },
+    {
+      "id": "benedetta",
+      "name": "Benedetta",
+      "role": "Assassin"
+    },
+    {
+      "id": "khaleed",
+      "name": "Khaleed",
+      "role": "Fighter"
+    },
+    {
+      "id": "barats",
+      "name": "Barats",
+      "role": "Tank"
+    },
+    {
+      "id": "brody",
+      "name": "Brody",
+      "role": "Marksman"
+    },
+    {
+      "id": "yve",
+      "name": "Yve",
+      "role": "Mage"
+    },
+    {
+      "id": "mathilda",
+      "name": "Mathilda",
+      "role": "Support"
+    },
+    {
+      "id": "paquito",
+      "name": "Paquito",
+      "role": "Fighter"
+    },
+    {
+      "id": "gloo",
+      "name": "Gloo",
+      "role": "Tank"
+    },
+    {
+      "id": "beatrix",
+      "name": "Beatrix",
+      "role": "Marksman"
+    },
+    {
+      "id": "phoveus",
+      "name": "Phoveus",
+      "role": "Fighter"
+    },
+    {
+      "id": "natan",
+      "name": "Natan",
+      "role": "Marksman"
+    },
+    {
+      "id": "aulus",
+      "name": "Aulus",
+      "role": "Fighter"
+    },
+    {
+      "id": "aamon",
+      "name": "Aamon",
+      "role": "Assassin"
+    },
+    {
+      "id": "valentina",
+      "name": "Valentina",
+      "role": "Mage"
+    },
+    {
+      "id": "edith",
+      "name": "Edith",
+      "role": "Tank"
+    },
+    {
+      "id": "floryn",
+      "name": "Floryn",
+      "role": "Support"
+    },
+    {
+      "id": "yin",
+      "name": "Yin",
+      "role": "Fighter"
+    },
+    {
+      "id": "melissa",
+      "name": "Melissa",
+      "role": "Marksman"
+    },
+    {
+      "id": "xavier",
+      "name": "Xavier",
+      "role": "Mage"
+    },
+    {
+      "id": "julian",
+      "name": "Julian",
+      "role": "Assassin"
+    },
+    {
+      "id": "fredrinn",
+      "name": "Fredrinn",
+      "role": "Fighter"
+    },
+    {
+      "id": "joy",
+      "name": "Joy",
+      "role": "Assassin"
+    },
+    {
+      "id": "novaria",
+      "name": "Novaria",
+      "role": "Mage"
+    },
+    {
+      "id": "arlott",
+      "name": "Arlott",
+      "role": "Fighter"
+    },
+    {
+      "id": "ixia",
+      "name": "Ixia",
+      "role": "Marksman"
+    },
+    {
+      "id": "nolan",
+      "name": "Nolan",
+      "role": "Assassin"
+    },
+    {
+      "id": "cici",
+      "name": "Cici",
+      "role": "Fighter"
+    },
+    {
+      "id": "chip",
+      "name": "Chip",
+      "role": "Support"
+    },
+    {
+      "id": "zhuxin",
+      "name": "Zhuxin",
+      "role": "Mage"
+    },
+    {
+      "id": "suyou",
+      "name": "Suyou",
+      "role": "Assassin"
+    },
+    {
+      "id": "lukas",
+      "name": "Lukas",
+      "role": "Fighter"
+    },
+    {
+      "id": "kalea",
+      "name": "Kalea",
+      "role": "Support"
+    },
+    {
+      "id": "zetian",
+      "name": "Zetian",
+      "role": "Mage"
+    },
+    {
+      "id": "obsidia",
+      "name": "Obsidia",
+      "role": "Marksman"
+    },
+    {
+      "id": "sora",
+      "name": "Sora",
+      "role": "Fighter"
+    },
+    {
+      "id": "marcel",
+      "name": "Marcel",
+      "role": "Support"
+    },
+    {
+      "id": "hirara",
+      "name": "Hirara",
+      "role": "Assassin"
+    },
+    {
+      "id": "dori",
+      "name": "Dori",
+      "role": ""
+    }
+  ]
+}
 
