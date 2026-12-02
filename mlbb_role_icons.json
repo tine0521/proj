@@ -1,1 +1,24 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "name": "Assassin"
+    },
+    {
+      "name": "Tank"
+    },
+    {
+      "name": "Support"
+    },
+    {
+      "name": "Marksman"
+    },
+    {
+      "name": "Fighter"
+    },
+    {
+      "name": "Mage"
+    }
+  ]
+}
 
